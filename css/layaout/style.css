@@ -1,0 +1,101 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    background-color: #f80;
+    color: #fff;
+}
+
+.header{
+    min-height: 100vh;
+    box-sizing: border-box;
+    background-image: url("https://www.palco23.com/files/0002017/004temas/FC%20Barcelona%20TAG.jpg");
+    display: flex;
+    background-size: cover;
+    
+}
+.header__overlay{
+    min-height: 100vh;
+    width: 100%;
+    background-color: #0006;
+    position: absolute;
+    z-index: 1;
+}
+.header__item-container{
+    z-index: 10;
+    position: relative;
+    margin: auto;
+    text-align: center;
+    max-width: 700px;    
+}
+.header__item-container p{
+    text-wrap: pretty;
+}
+.header__img{
+    min-width: 100px;
+    max-width: 50%;
+    filter: drop-shadow(0 0 20px #ffffff);
+    margin-bottom: 20px;
+}
+h1{
+    margin: 0;
+    font-size: 3.6rem;
+    text-wrap: balance;
+}
+
+.nav{
+    background-color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    z-index: 20;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+.nav__ul{
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+    margin: 10px 0;
+}
+.nav__item{
+    list-style: none;
+    margin: 10px 0;
+}
+.nav__logo-container{
+    flex-grow: 1;
+    text-align: center;
+}
+.nav__ul-container{
+    flex-grow: 4;
+}
+.nav__link{
+    color: #f80;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 1.3rem;
+    transition: background-color 0.3s, border-radiu 0.24s;
+}
+.nav__link:hover{
+    background-color: rgb(216, 181, 141);
+    border-radius: 20px;
+}
+.link--login{
+    background-color: #f80c;
+    border-radius: 20px;
+    color: #fff;
+    padding: 10px 20px;
+    margin-left: 10px;
+}
+.link--login:hover{
+    background-color: #f80;
+    color: white;
+}
+.nav__logo{
+    max-height: 60px;
+    margin: 10px 0;
+}

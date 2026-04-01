@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        hr {
+
+            height: 3px;
+            background-color: black;
+        }
+       /*  button { }                Selecciona todos los botones */
+       
+       /*  button[disabled] { }      Botón con atributo disabled */
+    /* atributo existente */
+       /*  [disabled] { }            Cualquier elemento con atributo disabled */
+    /* Hijo directo de tipo "p" */
+        .padre > p {
+            background-color:skyblue;
+            color: white;
+        }
+    /* hermano abyacente de tipo "p" */
+        .p1 + p{
+            background-color: red;
+        }
+    /* atributo con valor exacto */
+        a[href*="youtube"]{
+            background-color: red;
+            color: white;
+        }
+        a[href*="youtube"]:hover{
+            color: black;
+        }
+    /* atributo con lista de palabras */
+        /* data-mood es para guardar informacion, osea seria algo parecido a un class
+        es un tipo personalizable */
+        /* el ~= nos sirve para poder buscar dentro de data, informacion las cuales estan separadas por espacios */
+        [data-mood~="happy"] {
+            background: green;
+            color: white;
+            padding: 5px;
+        }
+    /* selector universal */
+        /* aplica valores a todos los elementos denteo de la clase, no imparte si son diferentes
+        tipos, todo se aplica */
+        .padre * {
+            background-color: blue;
+        }
+    /* atributos con listas compuestas */
+        /* se usa |= para seleccionar una inforacion dentro de lang, que seguido de ello este un "-"
+        ejemplos " es-"algo" " */
+        [lang|="es"] {
+             background: brown;
+             color: white;
+             padding: 5px;
+        }
+    /* comienzo de un atributo */
+        /* se usar ::after para añadir informacion despues del elemento seleccionado y content es la
+        funcion que añade el elemente, att es una funcion que llama a la informacion que tiene "href" */
+        .clase1 a[href]::after {
+            content: ": " attr(href);
+            display: inline-block;
+            color: #666;
+        }
+        /* el ^= selecciona con que comienza el valor del atributo href */
+        a[href^="http://"]::after {
+            content: ": (Página no segura) " attr(href);
+            color:black;
+        }
+    /* final de un atributo */
+        /* $= selecciona, con que termina el atributo */
+        a[href$="yara/"]::before {
+            content: url("url.svg");
+            width:15px;
+            height:15px;
+        }
+        a[href$=".pdf"]::before {
+            content: url("pdf.svg");
+            width:15px;
+            height:15px;
+        }
+    /* atributo que contiene texto */
+        /* *= selecciona o busca, los "a" que tenga el atributo href, el cual contenga
+        el valor "messi" no importa si esta al inicio o al final */
+        /* yo solo aumente el ::after */
+        a[href*="messi"]::after{
+            content:" :   " attr(href);
+            color: #666;
+            display: inline-block;
+        }
+    /* atributo que contiene texto (no importa si es mayuscula o miniscula) */
+        /* es lo mismo al ejemplos anterior solo que, se le aumenta la " i " antes del cierre
+        de corchetes */
+        a[href*="messi" i]::after{
+            content:" :   " attr(href);
+            color: #666;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div>
+            <button disabled>inicio</button>
+            <button disabled>inicio</button>
+            <button>fin</button>
+            <button>atras</button>
+        </div>
+    </div>
+    <div>
+        <div class="padre">
+            <p class="p1">ho yara 1</p>
+            <p class="p1">ho yara 2</p>
+            <p class="p1">ho yara 3</p>
+        </div>
+        <div>
+            <a href="https://www.youtube.com/watch?v=qU9mHegkTc4"> 505 monkeys</a>
+        </div>
+        <br>
+        <div>
+            <div data-mood="sad face">:( Sad!<div>
+            <div data-mood="happy face">:) Happy!</div>
+        </div>
+        <br><hr>
+        <div>
+            <div lang="es-MX es-ES">Spanish</div>
+            <div lang="en-US">English</div>
+        </div>
+        <hr>
+        <fieldset>
+            <div class="clase1">
+                <p>
+                    <a href="https://www.google.com.pe/?hl=es">Google</a>
+                </p>
+                <p>
+                    <a href="http://www.facebook.com/reel/789032839335681">Facebook</a>
+                </p>
+            </div>
+        </fieldset>
+        <div>
+            <p>
+                <a href="https://manz.dev/file.pdf">File.PDF</a>
+            </p>
+            <p>
+                <a href="https://manz.yara/">Manz.dev website</a>
+            </p>
+        </div>
+        <div>
+            <a href="https://manz.messi/">El mejor del mundo</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+html {
+    background:black ;
+    font-family:Arial, Helvetica, sans-serif;
+}   
+   
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    height:104px;
+    background-color: rgb(24, 23, 23);
+    padding:20px;
+    align-items: center;
+}
+.logo{
+    display:flex;
+    align-items: center;
+}
+.logo img {
+    height:100px;
+}
+
+.link{
+    color:white ;
+    text-decoration:none;
+    padding:10px
+}
+
+ a:hover {
+    color: red;
+}
+
+.imagen{
+    margin:0;
+    padding:0;
+}
+
+footer{
+    color:whitesmoke;
+    position:absolute ;
+    padding: 20px;
+    margin: 0;
+    background:rgb(24, 23, 23);
+    display: flex ;
+    height: 100px
+    align-items: center ;
+    justify-content:space-between;
+}
+
+.mivideo{
+    position:absolute ;
+    top:0
+    widht:100% ;
+    height: 100% ;
+    object-fit:cover;
+}
+
+ .seccion {
+    font-size:100px;
+    color:white ;
+    position: relative;   
+}
+#articulo {
+    position: 
+}

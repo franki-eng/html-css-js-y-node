@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            /* border-color: black; */
+            border-inline: 5px;
+            border-block: 5px;
+            border-color: black;
+            border-style:double;
+            background-color: beige;
+        }
+        p{
+            margin: 0px;
+        }
+        .container .elements :first-child {
+            background-color: blue;
+            color:white;
+        }
+        .container .elements :last-child{
+            background-color: brown;
+            color: white;
+        }
+        .elements2 .element2:nth-of-type(2){
+            background-color: skyblue;
+        }
+        /* .elements2 .element2:nth-of-type(3) {
+            background-color: blue;
+            color: white;
+        } */
+        /* selecciona todo los elemenos de tipo "p" */
+        .elements2 p:nth-of-type(n){
+            background-color: red;
+        }
+    /* este es de la parte ultima donde container3 */
+        /* Selecciona "Element 1" */
+        .container3 div:first-of-type {
+           background: gold;
+        }
+
+        /* Selecciona "Element 3" */
+        .container3 p:first-of-type {
+            background: lime;
+        }
+
+        /* Selecciona los dos anteriores */
+        /* osea que selecciona a los 2 elementos, solo a los primeros hijos
+        container3 */
+        .container3 :first-of-type {
+            border: 2px solid black;
+        }
+        .container3 div:last-of-type {
+            background-color: lightsalmon;
+            border: 2px solid black;
+        }
+        /* Seleccionamos sólo el "Element 2", ya que no hay un segundo <p> */
+        .container4 div:nth-of-type(2) {
+            background: gold;
+            border: 2px solid black;
+        }
+        /* Selecciona el hijo de un padre que sólo tiene un elemento hijo */
+        .container5 :only-child {
+            color: black;
+            background-color: lime;
+            border-style:solid;
+            border-color: blue;
+            padding-inline-start: 10px;
+        }
+        /* Selecciona los hijos de un padre que sólo tiene un elemento hijo de su mismo tipo */
+        /* En este caso, seleccionaría todos */
+        .container6 :only-of-type {
+            background: gold;
+            border: 2px solid black;
+        }
+        .container6 strong:first-of-type{
+            margin-top:1000px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div>
+            <div class="container">
+                <div class="elements">
+                  <div class="element">Element</div>
+                  <div class="element">Element</div>
+                  <div class="element">Element</div>
+                </div>
+                <div class="elements">
+                  <div class="element">Element</div>
+                  <div class="element">Element</div>
+                  <div class="element">Element</div>
+                </div>
+            </div>
+            <br><hr>
+            <div>
+                <div class="container2">
+                    <div class="elements2">
+                      <div class="element2">Element</div>
+                      <p>yara</p>
+                      <div class="element2">Element</div>
+                      <div class="element2">Element</div>
+                    </div>
+                    <div class="elements2">
+                      <div class="element2">Element</div>
+                      <p>yara</p>
+                      <div class="element2">Element</div>
+                      <div class="element2">Element</div>
+                    </div>
+                  </div>
+            </div>
+        </div>
+        <hr><hr>
+        <div>
+            <div class="container3">
+                <div class="element3">Element 1</div>
+                <div class="element3">Element 2</div>
+                <p class="element3">Element 3</p>
+                <div class="element3">Element 4</div>
+            </div>
+            <div><hr><hr>
+                <div class="container4">
+                    <div class="element4">Element 1</div>
+                    <div class="element4">Element 2</div>
+                    <p class="element4">Element 3</p>
+                    <div class="element4">Element 4</div>
+                </div>
+                <hr><hr>
+                <div class="container5">
+                    <p>hello</p>
+                </div>
+                <div>
+                    <div class="container6">
+                        <strong>Hi</strong>
+                        <p>Ho</p>
+                        <br>
+                    </div>
+                    <div class="container6">
+                        <strong>Hi</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

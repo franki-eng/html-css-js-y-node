@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    height:104px;
+    background-color: rgb(24, 23, 23);
+    padding:20px;
+    align-items: center;
+}
+.logo{
+    display:flex;
+    align-items: center;
+}
+.logo img {
+    height:100px;
+}
+
+.link{
+    color:white ;
+    text-decoration:none;
+    padding:10px
+}
+
+ a:hover {
+    color: red;
+}

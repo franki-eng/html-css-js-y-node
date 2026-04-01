@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+    <div class="gastos_wrapper">
+        <div class="all_gastos">
+            <div class="formulario_container">
+                <div class="ubicacion_alertas"></div>
+                <form class="formulario_total">
+                    <div class="inputs_container">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" name="" id="nombre" placeholder="Comida">
+                        <label for="categoria">Categoria
+                            <span class="material-symbols-outlined">
+                                Category
+                                </span>
+                        </label>
+                        <select name="" id="categoria">
+                            <option selected disabled>Selecciona</option>
+                            <option value="alimentacion">Alimentacion</option>
+                            <option value="transporte">Transporte</option>
+                            <option value="vivienda">Vivienda</option>
+                            <option value="salud">Salud</option>
+                            <option value="ropa">Ropa</option>
+                            <option value="ahorro">Ahorro</option>
+                            <option value="otros">Otros</option>
+                        </select>
+                        <label for="fecha">Fecha</label>
+                        <input type="date" name="fecha" id="fecha">
+                        <label for="gasto">Monto</label>
+                        <input type="text" placeholder="$" id="gasto">
+                    </div>
+                    <div class="button-container">
+                        <button type="submit" class="buttons"><span class="material-symbols-outlined tipos">send</span></button>
+                        <button type="reset" class="buttons"><span class="material-symbols-outlined tipos">delete</span></button>
+                    </div>
+                </form>
+            </div>
+            <div class="lista_gastos">
+                <table class="table">
+                    <tr class="table_row_number_one">
+                        <th class="table_head">Nombre</th>
+                        <th class="table_head">Categoria</th>
+                        <th class="table_head">Fecha</th>
+                        <th class="table_head">Monto</th>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+<!--     <script src="varibles.js" type="module"></script>
+    <script src="funciones.js" type="module"></script>
+    <script src="app.js" type="module"></script> -->
+    <script src="app2.js"></script>
+</body>
+</html>

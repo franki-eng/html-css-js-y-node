@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    /* se el aplicara a solo los input que esten seleccionados */
+        .container input:checked + span {
+            color: green;
+        }
+   /*  cuando un elemento es indeterminado (osea no tiene valor) */
+        :indeterminate + span {
+            background: black;
+            color: white;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <input type="checkbox" checked> <span>First option</span>
+            <input type="checkbox"> <span>Second option</span>
+            <input type="checkbox"> <span>Third option</span>
+        </div>
+        <br>
+        <div> <!-- se supone que on JS el primer checkbox se cambiaria a color negro -->
+            <input type="checkbox"> <span>First option (Indeterminated)</span>
+            <input type="checkbox"> <span>Second option</span>
+            <input type="checkbox"> <span>Third option</span>
+        </div>
+    </main>
+</body>
+</html>

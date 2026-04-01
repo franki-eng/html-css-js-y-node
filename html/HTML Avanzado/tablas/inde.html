@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #aaa4;
+            font-size: 16px;
+        }
+        table{
+            min-width: 550px;
+            text-align: center;
+            margin: auto;
+            margin-top: 40px;
+            box-shadow: 0 0 15px #0025;
+            padding: 0px 10px;
+            border-spacing: 12px;
+            font-family: sans-serif;
+        }
+        th, td{
+            border-bottom: 1px solid #002;
+            padding: 6px 0px;
+            
+        }
+        th{
+            font-size: 1.2rem;
+            color: 3222;
+        }
+        td{
+            color: #444;
+        }
+        .th_total, .td_total{
+            border: none;
+            padding: 5px;
+            color: #002;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- vamos a crear una tabla usando html y css -->
+    <table>
+        <thead>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Cantidad</th>
+        </thead>
+        <tBody>
+            <tr>
+                <td>Banana</td>
+                <td>$5</td>
+                <td>1 kg</td>
+            </tr>
+            <tr>
+                <td>Pera</td>
+                <td>$3</td>
+                <td>2 kg</td>
+            </tr>
+            <tr>
+                <td>Manzana</td>
+                <td>$5</td>
+                <td>3kg</td>
+            </tr>
+        </tBody>
+        <tfoot>
+            <th class="th_total">Total</th>
+            <td class="td_total" colspan="2">$13</td>
+        </tfoot>
+    </table>
+</body>
+</html>

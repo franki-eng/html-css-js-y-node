@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>radio-checkbok</title>
+</head>
+<body>
+    <header>
+        <h1>Radio-Checkbok</h1>
+    </header>
+    <main>
+        <!-- este input es de seleccion unica -->
+        <section>
+            <form id="formsent">
+                <h2>Selecciona tu nivel de poder</h2>
+                <label for="guerrero">saiyajin</label>
+                <input type="radio" name="personaje" id="guerrero" value="saiyajin">
+                <br>
+                <label for="guerrero1">humano</label>
+                <input type="radio" name="personaje" id="guerrero1" value="humano">
+                <br>
+                <label for="guerrero2">Ñawi</label>
+                <input type="radio" name="personaje" id="guerrero2" value="ñawi">
+                <br>
+                <button type="submit" id="btn_sent">enviar</button>
+            </form>
+        </section>
+        <hr>
+        <hr>
+        <!-- este input es de seleccion multiple -->
+        <section id="deportes">
+            <h2>Selecciona tus deportes</h2>
+            <form action="">
+                <label for="futbol">futbol</label>
+                <input type="checkbox" name="deportes" id="futbol" value="futbl">
+                <br>
+                <label for="basquet">basquet</label>
+                <input type="checkbox" name="deportes" id="basquet" value="basquet">
+                <br>
+                <label for="natacion">natacion</label>
+                <input type="checkbox" name="deportes" id="natacio" value="natacion">
+                <button type="submit">enviar</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>

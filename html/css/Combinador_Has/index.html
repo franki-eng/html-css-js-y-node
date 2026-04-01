@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            background-color: beige;
+        }
+        /* Usando has() */
+        /* has es como una condicional, se aplicaran los cambios siempre y cuando
+        cumplan con lo que esta dentro de los parentesis */
+        .datos :has(input#name) {
+            background-color: aquamarine;
+            color: black;
+            border: 2px solid black;
+        }
+        /* en este caso, se lee asi,  dentro de la clase datos, debe de tener un input
+        con id de "name" y los cambios se aplicaran a el elemento legend */
+        .datos :has(input#name) legend{
+            background-color: aquamarine;
+            color: black;
+            border: 2px solid black;   
+        }
+        /* cuando un ID tenga espacios, debes de poner \, ya que este simbolisa un espacio
+        dentro del ID */
+        .datos :has(input#last\ name){
+            background-color: skyblue;
+            color: black;
+            border: 2px solid black;
+        }
+        .datos :has(input#last\ name) legend{
+            background-color: skyblue;
+            color: black;
+            border: 2px solid black; 
+        }
+        .datos:nth-of-type(2) fieldset{
+            margin-block-start: 10px;
+        }
+        
+        /* Ejemplo mas complejo */
+        .card:has(p) h2 {
+            color: black;
+            background-color:salmon ;
+            padding-left: 20px;
+        }
+        /* esto se aplicara a todas las imagenes */
+        .container img {
+            width: 64px;
+            height: 64px;
+        }
+        .container a {
+            border: 3px solid black;
+            padding: 5px;
+        }
+        /* se aplicara el hover a todos los a en container */
+        .container a:hover {
+            border-color: blue;
+            color: blue;
+        }
+        /* esto aplicara un hover a aquellos "a" que tengan una imagenes como hijo directo */
+        .container a:hover:has(> img) {
+            border-color: red;
+        }
+        .container2 {
+            display: flex;
+            gap: 10px;
+            background: grey;
+            margin: 10px;
+        }
+        .item {
+            width: 50px;
+            height: 50px;
+            background: #222;
+            border: 2px solid black;
+        }
+        /* se aplicara siempre y cuando tenga almenos 3 o mas hijos de clase "item"
+        en este caso :nth-child(3 of .item) funciona de igual forma que un :nth-of-type(3 of .item)
+        ya que, no importa el orden, siempre y cuando este dentro de un has() */
+        .container2:has(:nth-child(3 of .item)) {
+            background: indigo;
+        }
+    /* selector de estado */
+        .item2 {
+            width: 50px;
+            height: 50px;
+            background: grey;
+        }
+        .custom-container:has(input:checked) .item2 {
+            background: indigo;
+            width: 10px;
+            height: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div>
+            <div class="datos">
+                <fieldset>
+                    <legend>Datos</legend>
+                    <label for="name">Name</label>
+                    <input type="text" placeholder="Your name" id="name">
+                </fieldset>
+            </div>
+            <div class="datos">
+                <fieldset>
+                    <legend>Fisic</legend>
+                    <label for="las name">Last name</label>
+                    <input type="text" placeholder="Your last name" id="last name">
+                </fieldset>
+            </div>
+        </div>
+        <div>
+            <div class="card">
+                <h2>Título de la tarjeta</h2>
+                <p>Contenido de la tarjeta.</p>
+              </div>
+              <div class="card">
+                <h2>Título de la tarjeta</h2>
+                <div>Otro contenido sin párrafo.</div>
+              </div>
+        </div>
+        <br>
+        <div>
+            <div class="container">
+                <a href="https://manz.dev/"><img src="astronaut.png" alt="Astronauta ManzDev"></a>
+                <a href="https://manz.dev/"><img src="batmanz.png" alt="BatManzDev"></a>
+                <a href="https://manz.dev/">https://manz.dev/</a>
+            </div>
+        </div>
+        <br>
+        <div>
+            <div class="container2">
+                <div class="item"></div>
+                <div class="item"></div>
+              </div>
+              <div class="container2">
+                <div class="item"></div>
+                <div class="item"></div>
+                <div class="item"></div>
+              </div>              
+              <div class="container2">
+                <div class="item"></div>
+                <div class="item"></div>
+                <div class="item"></div>
+                <div class="item"></div>
+              </div>              
+              <div class="container2">
+                <div class="item"></div>
+                <div class="noitem"></div>
+                <div class="noitem"></div>
+                <div class="item"></div>
+              </div>
+        </div>
+        <div class="custom-container">
+            <label>
+                <input type="checkbox"> Marca esta casilla
+            </label>
+            <div class="container3">
+                <div class="item2"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1::first-letter{
+            color:  red;
+            font-size: 2em;
+        }
+        div p::first-line{
+            color: #f00;
+        }
+        div p::selection{
+            background-color: #f00;
+            color: #fff;
+        }
+        input::placeholder{
+            color: #fff;
+            background-color: #000;
+        }
+        label:has(input[type="text"]){
+            color: blue;
+            background-color: #000;
+            padding: 15px;
+        }
+        ul li::before{
+            content: "Element: ";
+            color: #00f;
+        }
+        ul li::after{
+            content: " despues";
+            color: #95ff5df6;
+        }
+        li::marker{
+            color: crimson;
+        }
+    </style>
+</head>
+<body>
+    <h1>TITULO</h1>
+    <section>
+        <ul>
+            <li class="elemento1">elemento 1</li>
+            <li class="excluir">elemento 2</li>
+            <li>elemento 3</li>
+            <li>elemento 8</li>
+        </ul>
+    </section>
+    <div>nose</div>
+    <section>dilan grande</section>
+    <div>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Maxime, quidem. Maiores porro quo suscipit iusto, illum enim vero blanditiis reprehenderit dolore facilis iste cumque distinctio ex, mollitia veniam asperiores libero!</p>
+    </div>
+    <div>
+        <label>
+            Nombre
+            <input type="text" placeholder="Ingres tu nombre especial">
+        </label>
+    </div>
+</body>
+</html>

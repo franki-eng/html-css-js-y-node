@@ -1,0 +1,3 @@
+
+[build]
+  functions = "netlify/functions"  # Ruta a la carpeta de funciones

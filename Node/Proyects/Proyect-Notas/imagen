@@ -1,0 +1,61 @@
+📦 tu-proyecto
+ ┣ 📂 prisma                 # 📌 Configuración y esquemas de BD
+ ┃ ┣ 📄 schema.prisma
+ ┃ ┣ 📄 seed.ts
+ ┃ ┗ 📄 migrations/
+ ┣ 📂 src
+ ┃ ┣ 📂 config               # 📌 Configuración general (env, JWT, bcrypt, etc.)
+ ┃ ┃ ┣ 📄 bcrypt.ts
+ ┃ ┃ ┣ 📄 envs.ts
+ ┃ ┃ ┣ 📄 index.ts
+ ┃ ┃ ┣ 📄 jwt.adapter.ts
+ ┃ ┃ ┗ 📄 regular-exp.ts
+ ┃ ┣ 📂 data                  # 📌 Capa de datos (repositorios)
+ ┃ ┃ ┣ 📂 repositories
+ ┃ ┃ ┃ ┣ 📄 task.repository.ts
+ ┃ ┃ ┃ ┗ 📄 user.repository.ts
+ ┃ ┃ ┗ 📄 index.ts
+ ┃ ┣ 📂 domain                # 📌 Capa de dominio (entidades, DTOs y reglas de negocio)
+ ┃ ┃ ┣ 📂 dtos
+ ┃ ┃ ┃ ┣ 📄 task.dto.ts
+ ┃ ┃ ┃ ┗ 📄 user.dto.ts
+ ┃ ┃ ┣ 📂 entities
+ ┃ ┃ ┃ ┣ 📄 task.entity.ts
+ ┃ ┃ ┃ ┗ 📄 user.entity.ts
+ ┃ ┃ ┣ 📂 errors
+ ┃ ┃ ┃ ┗ 📄 custom-error.ts
+ ┃ ┃ ┗ 📄 index.ts
+ ┃ ┣ 📂 application           # 📌 Capa de aplicación (casos de uso)
+ ┃ ┃ ┣ 📂 use-cases
+ ┃ ┃ ┃ ┣ 📂 task
+ ┃ ┃ ┃ ┃ ┣ 📄 create-task.usecase.ts
+ ┃ ┃ ┃ ┃ ┣ 📄 get-tasks.usecase.ts
+ ┃ ┃ ┃ ┃ ┣ 📄 update-task.usecase.ts
+ ┃ ┃ ┃ ┃ ┗ 📄 delete-task.usecase.ts
+ ┃ ┃ ┃ ┗ 📂 user
+ ┃ ┃ ┃ ┃ ┣ 📄 register-user.usecase.ts
+ ┃ ┃ ┃ ┃ ┣ 📄 login-user.usecase.ts
+ ┃ ┃ ┃ ┃ ┗ 📄 get-user.usecase.ts
+ ┃ ┃ ┗ 📄 index.ts
+ ┃ ┣ 📂 presentation         # 📌 Capa de presentación (controladores, rutas, middlewares)
+ ┃ ┃ ┣ 📂 auth
+ ┃ ┃ ┃ ┣ 📄 auth.controller.ts
+ ┃ ┃ ┃ ┣ 📄 auth.routes.ts
+ ┃ ┃ ┃ ┗ 📄 auth.middleware.ts
+ ┃ ┃ ┣ 📂 middlewares
+ ┃ ┃ ┃ ┣ 📄 auth.middleware.ts
+ ┃ ┃ ┃ ┗ 📄 error-handler.middleware.ts
+ ┃ ┃ ┣ 📂 routes
+ ┃ ┃ ┃ ┣ 📄 task.routes.ts
+ ┃ ┃ ┃ ┗ 📄 user.routes.ts
+ ┃ ┃ ┣ 📂 controllers
+ ┃ ┃ ┃ ┣ 📄 task.controller.ts
+ ┃ ┃ ┃ ┗ 📄 user.controller.ts
+ ┃ ┃ ┗ 📄 server.ts
+ ┃ ┗ 📄 app.ts
+ ┣ 📄 .env                   # 📌 Variables de entorno
+ ┣ 📄 .gitignore
+ ┣ 📄 docker-compose.yml
+ ┣ 📄 package.json
+ ┣ 📄 tsconfig.json
+ ┗ 📄 README.md

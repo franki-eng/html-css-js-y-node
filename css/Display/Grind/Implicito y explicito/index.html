@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: sans-serif;
+        }
+        .grid{
+            display: grid;
+            height: 80vh;
+            grid-template-columns: repeat(3, 150px);
+            grid-template-rows: repeat(3, 150px);
+            /* con grid-auto-flow, estas cambiando el orden, osea cuando creamos mas elmentos, los cuales no los definimos explicitamente, me refiero cuando no los tomamos en cuenta en el grid-template-columns ni en grid-template-rows, los grid-item, se crean todos mediante filas, ya que no se pueden crear mas columnas de manera implicata, pero cuando usamos grid-auto-flow y dentro ponemos colums, estariamos cambiando el orden, en vex que aparescan mediante nuevas filas, se crearian nuevas columnas */
+            grid-auto-flow: column;
+            /* con grid-auto-columns y con grid-auto-rows, osea estas funciones se usan cuando las nuevas items que se crean tengan un valor tanto alto como ancho, como explique anteriormente, cuando creamos mas grid-items, los cuales no definimos con sus valores que mencione, estos tomas valores predeterminados, pero con las propiedades que dije al inicio, se puede dar valores a esos nuevos items creados */
+            grid-auto-columns: 100px;
+            grid-auto-rows: 100px;
+        }
+        .grid-item{
+            background-color: #48e;
+            padding: 10px;
+            margin: 10px;
+            font-size: 30px;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <div class="grid-item">1</div>
+        <div class="grid-item">2</div>
+        <div class="grid-item">3</div>
+        <div class="grid-item">4</div>
+        <div class="grid-item">5</div>
+        <div class="grid-item">6</div>
+        <div class="grid-item">7</div>
+        <div class="grid-item">8</div>
+        <div class="grid-item">9</div>
+        <div class="grid-item">10</div>
+        <div class="grid-item">11</div>
+        <div class="grid-item">12</div>
+        <div class="grid-item">13</div>
+    </div>
+</body>
+</body>
+</html>

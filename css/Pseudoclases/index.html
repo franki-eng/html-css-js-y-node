@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            margin: 30px;
+            font-family: sans-serif;
+        }
+        /* cuando paso por encima el mouse */
+        h1:hover{
+            background-color: gray;
+            color: white;
+            padding: 14px;
+        }
+        /* caundo doy click o mantego clickeado */
+        h1:active{
+            background-color: blue;
+            color: skyblue;
+            letter-spacing: 1px;
+        }
+        /* primer hijo de tipo li */
+        ul li:first-child{
+            color: #00f;
+        }
+        /* ultimo hijo de tipo li */
+        ul li:last-child{
+            color: #f00;
+        }
+        /* cualquier elemento  se usa el :nth-child(numero)  numero es la posicion del elemento */
+        ul li:nth-child(3){
+            color: #0f0;
+        }
+    /* aplica unos estilos a todos los li que no tengan la clase excluir y que esten dentro de un ul */
+        /* ul li:not(.excluir){
+            color:#ff2;
+        } */
+         /* usando is, este acumula un grupo de elemetos los cuales queires que todos tengas los mismos estilo */
+        section :is(.elemento1, .elemento4, .elemento6){
+            color: aliceblue;
+            background-color: black;
+        }
+        /* usando has */
+        aca esta pregunta si hay un div que tengo por hermano abyacente un section, entonces aplica los estilos al div
+        div:has(+section){
+            color: red;
+            background-color: #000;
+            padding: 4px;
+        }
+    </style>
+</head>
+<body>
+    <h1>TITULO</h1>
+    <section>
+        <ul>
+            <li class="elemento1">elemento 1</li>
+            <li class="excluir">elemento 2</li>
+            <li>elemento 3</li>
+            <li class="elemento4">elemento 4</li>
+            <li class="excluir">elemento 5</li>
+            <li class="elemento6">elemento 6</li>
+            <li class="excluir">elemento 7</li>
+            <li>elemento 8</li>
+        </ul>
+    </section>
+    <div>nose</div>
+    <section>dilan grande</section>
+</body>
+</html>

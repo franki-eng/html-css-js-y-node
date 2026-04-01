@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "../../css"
+		},
+		{
+			"path": "../../DOM"
+		},
+		{
+			"path": "../../html"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../Practicas"
+		},
+		{
+			"path": "../../Node"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Practicas"
+	}
+}

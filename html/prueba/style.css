@@ -1,0 +1,23 @@
+
+
+#input-nombre {
+    color: black;
+    background-color: rgb(195, 231, 141);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+#input-nombre:focus{
+    border-color: white;
+    background-color: rgb(112, 245, 112);
+    box-shadow: 5px 5px 5px black;
+}
+
+div{
+    height: 100px;
+    width: 150px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+
+}

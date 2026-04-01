@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background: linear-gradient(#005085, #ffffff);
+        }
+        .contenido{
+            width: 100vw;
+            height: 100vh;
+            display: grid;
+            grid-template-columns: repeat(2, 200px);
+            grid-template-rows: repeat(2, 200x);
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+        }
+        button{
+            width: 80%;
+            margin: auto;
+        }
+        .container_datos{
+            grid-column: 1 /span 2;
+            grid-row: 3 /span 1;
+            display: none;
+        }
+        .table{
+            width: 100%;
+            margin: auto;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenido">
+        <button type="button" id="cargarTXT">Obtener desde TXT</button>
+        <button type="button" id="cargarJson">Cargar Json - Objeto</button>
+        <button type="button" id="cargarJsonArray">Cargar Json - Array</button>
+        <button type="button" id="cargarAPI">Cargar API</button>
+        <div class="container_datos">
+            <table class="table">
+                <tr>
+                    <th>Nombre</th>
+                    <th>Empresa</th>
+                    <th>Cargo</th>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <script src="app.js"></script>
+    <script src="app2.js"></script>
+    <script src="app3.js"></script>
+    <script src="app4.js"></script>
+</body>
+</html>

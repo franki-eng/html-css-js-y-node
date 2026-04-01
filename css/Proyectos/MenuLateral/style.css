@@ -1,0 +1,198 @@
+*{
+    box-sizing: border-box;
+}
+body, div, ul, li, a, h1, h2,h3,h4{
+    margin: 0;
+    padding: 0;
+}
+label ,.sidebar_nav{
+    user-select: none;
+}
+body{
+    /* aca estamos creando variables, que en este caso albergan colores */
+    --bg-color: color-mix(in srgb, #f62 70%, #fff);
+    --sidebar-color: #fff;
+    --dark-color: #f62;
+    --text-color: #444;
+    background-color: var(--bg-color);
+    font-family: sans-serif;
+}
+/* SIDEBAR STYLE */
+
+.sidebar{
+    background-color: var(--sidebar-color);
+    position: fixed;
+    height: 100dvh;
+    /* el clamp es una funcion donde los extremos son los limites y el medio es la medidada recomendada */
+    width: clamp(120px, 16vw, 300px);
+    font-size: clamp(1rem, 1.5vw, 3rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px 0 30px;
+    padding-left: 10px;
+}
+.sidebar_nav{
+    display: flex;
+    flex: 1;
+}
+.sidebar_nav ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+}
+.sidebar_item{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    color:  var(--dark-color);
+    padding-left: 10px;
+    border-radius: 36px 0 0 36px;
+    position: relative;
+}
+.sidebar_item span {
+    padding-block: 10px;
+    font-size: 2rem;
+    padding-right: 7px;
+}
+.sidebar_item:hover{
+    background-color: var(--bg-color);
+    color: var(--sidebar-color);
+    
+}
+.sidebar_item::after, .sidebar_item::before{
+    content: "";
+    background-color: var(--bg-color);
+    position: absolute;
+    right: 0;
+    width: 18px;
+    height: 18px;
+    background-color: transparent;
+}
+.sidebar_item:hover::before{
+    border-bottom-right-radius: 25px;
+    top: -18px;
+    box-shadow: 4px 4px 0px 4px var(--bg-color);
+}
+.sidebar_item:hover::after{
+    border-top-right-radius: 25px;
+    bottom: -18px;
+    box-shadow: 4px -4px 0px 4px var(--bg-color);
+}
+.sidebar_picture{
+    margin-left: 1.5rem;
+    position: relative;
+    z-index: 10;
+}
+.sidebar_picture img{
+    width: clamp(4rem, 75%, 20rem);
+    margin: auto;
+    filter: drop-shadow(0 0 8px #000);
+}
+.sidebar_profile .sidebar_item:first-child{
+    margin-block: 8px;
+    padding: 6px 10px;
+}
+.sidebar_item a{
+    color: inherit;
+    text-decoration: none;
+}
+.sidebar_profile img{
+    width: 2rem;
+}
+.sidebar_profile .profile-option{
+    margin-left: 10px;
+    font-size: .8rem;
+    color: var(--text-color);
+}
+.sidebar_profile .sidebar_item:first-child:hover{
+    background-color: #0002;
+    height: min-content;
+    width: min-content;
+    border-radius: 25px;
+}
+.sidebar_profile .sidebar_item:first-child:hover span{
+    text-decoration: underline;
+}
+.sidebar_profile .sidebar_item:first-child::after{
+    display: none;
+}
+.sidebar_profile .sidebar_item:first-child::before{
+    display: none;
+}
+input[type="checkbox"]{
+    display: none;
+}
+.sidebar_form{
+    position: absolute;
+    z-index: 20;
+    right: -.7rem;
+}
+.sidebar label::after, .sidebar label::before{
+    content: "";
+    background-color: var(--bg-color);
+    position: absolute;
+    right: 0;
+    width: 13px;
+    height: 25px;
+    background-color: transparent
+}
+.sidebar label::before{
+    border-bottom-right-radius: 25px;
+    top: -25px;
+    left: 16px;
+    box-shadow: 4px 4px 0px 4px var(--bg-color);
+}
+.sidebar label::after{
+    border-top-right-radius: 25px;
+    bottom: -25px;
+    left: 16px;
+    box-shadow: 4px -4px 0px 4px var(--bg-color);
+}
+.sidebar label {
+    position: relative;
+    color: var(--sidebar-color);
+    background-color: var(--bg-color);
+    font-size: 2rem;
+    border-radius: 50%;
+    padding: .2rem;
+}
+
+input[type="checkbox"]:checked ~ label {
+    color: var(--bg-color);
+    background-color: var(--sidebar-color);
+}
+
+input[type="checkbox"]:checked ~ label::after, input[type="checkbox"]:checked ~ label::before {
+    display: none;
+}
+
+.sidebar:has(input[type="checkbox"]:checked){
+    width: 4.2rem;
+}
+
+.sidebar:has(input[type="checkbox"]:checked) picture{
+    width: fit-content;
+    margin-left: .75rem;
+}
+
+.sidebar:has(input[type="checkbox"]:checked) .sidebar_form{
+    top: 6rem;
+}
+
+.sidebar:has(input[type="checkbox"]:checked) .sidebar_picture img{
+    max-width: 3.2rem;
+    margin: 0;
+    filter: none;
+}
+.sidebar:has(input[type="checkbox"]:checked) .sidebar_picture {
+
+    margin: 0;
+}
+
+.sidebar:has(input[type="checkbox"]:checked) :is(.sidebar_item a, .profile-option){
+    display: none;
+}

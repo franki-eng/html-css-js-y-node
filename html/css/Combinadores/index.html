@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .post *{
+            margin: 3px;
+        }
+    /* combinadores descendientes */
+        /* en esta parte el que trabaja es el espacio " "  */
+        /* no imparto si son hijos o no, siempre y cuando esten dentro de un "div" */
+        div#page div{
+            color:red;
+        }
+    /* Hijo directo */
+        /* solo afectara a los hijos directos */
+        #page > div{
+            background-color: gold;
+        }
+    /* hermano contiguo */
+        /* el primer hermano no se toma en cuenta, no es inclusivo  ademas de que es abyacente*/
+        .post p+p{
+            color: blue;
+            background-color: aqua;
+        }
+    /* hermano general */
+    /* se aplica a los hermanos generales, no importa si no abyacente y no es inclusivo */
+        div.page2 p~p{
+            color: brown;
+        }
+    /* combinador universal */
+        /* .formulario *{
+            margin: 0;
+            color: black;
+            background-color: gray;
+            padding: 3px;
+        } */
+        .formulario :is(label, p){
+            margin: 0;
+            color: black;
+            padding: 3px;
+        }
+        .name::placeholder{
+            color:black;
+            background-color: gray;
+        }
+        input.name{
+            padding: 0;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div id="page">
+            <div>
+                <p>siu</p>
+                <div>
+                    <div>
+                        <p>ñawi, dilan grande</p>
+                    </div>
+                    <div>
+                        <p>nolose rick</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div>yara</div>
+            </div>
+            <div>
+                <p>asas</p>
+            </div>
+            <p>yara</p>
+            <p>yara</p>
+        </div>
+        <hr>
+        <div>
+            <div class="post">
+                <div>
+                    <p>parrafo 1</p>
+                    <p>parrafo 2</p>
+                    <p>parrafo 3</p>
+                    <p>parrafo 4</p>
+                    <span>span</span>
+                </div>
+                <div>
+                    siu
+                </div>
+                <div class="page2">
+                    <p>parrafo 1.1</p>
+                    <span>span 1.1</span>
+                    <p>parrafo 1.2</p>
+                </div>
+                <div>
+                    especial
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="menu">
+        <div>
+            <p>ho yaras</p>
+        </div>
+        <div class="formulario">
+            <form action="">
+                <label for="nombre">llenalo</label>
+                <input type="text" class="name" id="nombre" placeholder="Nombre" required>
+                <p>listo</p>
+                <button type="button">Enviar</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

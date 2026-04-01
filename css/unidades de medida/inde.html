@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        div{
+            background-color: #c4c4c4;
+            font-size: 20px;
+            margin: auto;
+            border-inline-start: 5px solid #8a8a8a;
+            padding: 15px 20px;
+            height: 23vh;
+            box-sizing: border-box;
+        }
+        h1{
+            font-size: 1.4em;
+            color: #1b1b1b;
+            padding:0 ;
+            margin:0;
+        }
+        span{
+            font-size: 0.6em;
+            color: #8a8a8a;
+        }
+        p{
+            /* el em toma el valor del tamaño de la fuente del padre, osea del div,  ejemplo yo puse  30px en el padre
+            y en el hijo puse 2em, esto quiere decir que el valor del hijo sera el doble que del padre, osea 60px; */
+           /*  pasa lo mismo con el rem, solo que este toma como ejemplo de la medidad del elemento padre, osea del padre padre, el cual seria un elemento de tipo html, osea como el root */
+           /* otro mas usado el vp, osea el view port, este tiene dos fomras el vh y el vw, osea el view width y el view height, este toma los valores del ancho de la ventana, osea cuando el navegador esta en pantalla completa este 
+           se guiara por ello, los elementos a tomas sreian del 0 al 100, */
+            margin: 10px 10px;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+    <!-- en esta parte veretemos los tipos de medidas que existen, aunque haya un monton, no veres
+     todos ya que la solo se usan unos cuantos -->
+    <div>
+        <h1>Has recibido un mensaje <span>(hace un momento)</span></h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi quae esse odio ducimus alias ullam dolores at ut eligendi quis? Alias voluptatum iste, distinctio labore accusamus vel est eum error?</p>
+    </div>
+</body>
+</html>

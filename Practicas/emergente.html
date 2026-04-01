@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #1b1a1a;
+            font-family: sans-serif;
+        }
+        .contains{
+            background-color: rgb(15, 14, 14);
+            width: 500px;
+            color: white;
+            margin: auto;
+            margin-top: 50px;
+            box-sizing: border-box;
+            padding: 20px;
+        }
+        h3{
+            display: block;
+            text-align: center;
+            margin: 0;
+            padding: 15px 0 10px;
+            font-family: sans-serif;
+            font-size: 25px;
+        }
+        .hidden{
+            display: none;
+        }
+        .contains2{
+            padding: 10px 20px;
+            font-size: 20px;
+        }
+        #newOptionTask{
+            margin-left: 140px;
+            width: 22%;
+            padding: 4px 8px;
+            margin-bottom: 12px;
+            font-family: sans-serif;
+        }
+        #newTask{
+            width: 62%;
+            padding: 4px 8px;
+            margin-left: 18px;
+            margin-bottom: 6px;
+        }
+        .newOption{
+            display: block;
+            margin-bottom: 6px;
+        }
+        #buttonEnviarNuevo{
+            display: block;
+            margin: auto;
+            margin-top: 20px;
+            background-color: #535252;
+            border-radius: 4px;
+            border: 2px solid #f0f8ff;
+            color: #f0f8ff;
+            padding: 4px 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="contains">
+        <h3>Edit Task</h3>
+        <div class="contains2">
+            <form id="fomrNewElements">
+                <div class="newOption">
+                    <label for="newOptionTask">Nuevo tipo de tarea</label>
+                    <select name="optionTask" id="newOptionTask">
+                        <option value="trabajo">Trabajo</option>
+                        <option value="personal">Personal</option>
+                        <option value="urgente">Urgente</option>
+                    </select>
+                </div>
+                <div class="newOption">
+                    <label for="newTask">Nueva tarea</label>
+                    <input type="text" id="newTask">
+                    <button type="submit" id="buttonEnviarNuevo">Enviar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+        <script src="emergente.js"></script>
+</body>
+</html> 

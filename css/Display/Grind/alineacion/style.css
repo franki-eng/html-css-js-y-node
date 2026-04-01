@@ -1,0 +1,35 @@
+body{
+    margin: 0;
+    font-family: 0;
+}
+body, div{
+    box-sizing: border-box;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    grid-template-rows: repeat(1, 150px);
+    gap: 10px;
+    padding: 10px;
+    justify-content: center;
+    /* con esta propiedad podemos moder el contenido dentro de la grilla, osea dentro del grid mas nos mover el grid en el eje x */
+    justify-items: stretch;
+    /* este afecta al hijo o al contenido en el eje y */
+    align-items: stretch;
+    /* align-content: afecta al padre osea al grid */
+    align-content: center;
+    border: 2px solid #000;
+    height: 100vh;
+}
+.grid-item{
+    background-color: #48e;
+    font-size: 30px;
+    max-width: 100%;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.grid-item:hover{
+    opacity: 0.74;
+}

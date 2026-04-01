@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            background-color: #222;
+        }
+        .wrapper{
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            width: 100vw;
+            justify-content: space-evenly;
+            flex-grow: 1;
+            align-items: center;
+        }
+        .btn{
+            padding: 10px 40px;
+            background-color: transparent;
+            color: #fff;
+            border-radius: 6px;
+            letter-spacing: 3px;
+            position: relative;
+        }
+        .btn-1{
+            border: 1px solid #48e;
+            overflow: hidden;
+        }
+        .btn-1::before{
+            content: "";
+            background-color:  #48e;
+            display: block;
+            height: 200%;
+            width: 140%;
+            position: absolute;
+            z-index: -1;
+            transition: top .6s, left .6s;
+            border-radius: 50%;
+            top: 100%;
+            left: 30%;
+        }
+        .btn-1:hover::before{
+            top: -35%;
+            left: -20%;
+        }
+        /* NEON BUTTON */
+        .buttton-container:has(.btn-2){
+            filter: drop-shadow(0 0 15px #48e), drop-shadow(0 0 4px #48e);
+            
+        }
+        .btn-2{
+            border: 1px solid#fff3;
+            color: #fff3;
+        }
+        .btn-2::before{
+            content: "";
+            background-color:  #48e;
+            display: block;
+            height: 1px;
+            width: 15%;
+            position: absolute;
+            right: 0;
+            left: 0;
+            top: -40%;
+            margin: auto;
+            z-index: -1;
+            opacity: 0;
+            transition: width .6s, top .2s;
+            animation: parpadeo-lineal 2s infinite alternate backwards;
+        }
+        @keyframes parpadeo-lineal {
+                0% {
+                    background-color: #48e;
+                    box-shadow: 0 0 6px #48e4, 0 0 16px #48e5;
+                }
+                25% {
+                    background-color: #fff3;
+                    box-shadow: none;
+                }
+                30% {
+                    background-color: #48e;
+                    box-shadow: 0 0 20px #48e4, 0 0 16px #48e5;
+                }
+                35% {
+                    background-color: #fff3;
+                    box-shadow: none;
+                }
+                50% {
+                    background-color: #48e;
+                    box-shadow: 0 0 20px #48e4, 0 0 16px #48e5;
+                }
+                60% {
+                    background-color: #fff3;
+                    box-shadow: none;
+                }
+                78% {
+                    box-shadow: 0 0 6px #48e4, 0 0 16px #48e5;
+                }
+                100% {
+                    box-shadow: 0 0 6px #48e4, 0 0 16px #48e5;
+                }
+        }
+        .btn-2:hover::before{
+            opacity: 0.74;
+            top: -20%;
+            width: 70%;
+        }
+        .btn-2:hover{
+            animation: parpadear 2s infinite alternate backwards;
+        }
+        @keyframes parpadear {
+            0% {
+                color: #fff3;
+                border: 1px solid #fff3;
+                text-shadow: none;
+                box-shadow: none;
+            }
+            25% {
+                border-color: #48e;
+                color: #48e;
+                box-shadow: 0 0 6px #48e4, 0 0 16px #48e5;
+                text-shadow: 0 0 9px #48e, 0 0  20px #8ca5c9;
+            }
+            30% {
+                color: #fff3;
+                border: 1px solid #fff3;
+                text-shadow: none;
+                box-shadow: none;
+            }
+            35% {
+                border-color: #48e;
+                color: #48e;
+                box-shadow: 0 0 6px #48e4, 0 0 16px #48e5;
+            }
+            50% {
+                color: #fff3;
+                border: 1px solid #fff3;
+                text-shadow: none;
+                box-shadow: 0 0 15px #48ee;
+            }
+            60% {
+                color: #48e;
+                border: 1px solid #fff3;
+                text-shadow: none;
+                box-shadow: none;
+            }
+            78% {
+                border-color: #48e;
+                color: #fff3;
+                text-shadow: 0 0 9px #48e, 0 s0 15px #3b6299;
+            }
+            100% {
+                border-color: #48e;
+                color: #48e;
+                box-shadow: 0 0 6px #48e4, 0 0 16px #48e5;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="button-container"><button class="btn btn-1">BUTTON</button></div>
+        <div class="button-container"><button class="btn btn-2">BUTTON</button></div>
+    </div>
+</body>
+</html>

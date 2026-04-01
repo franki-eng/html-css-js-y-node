@@ -1,0 +1,56 @@
+html {
+    font-family: 'Protest Riot', sans-serif;
+} 
+
+ body {
+    margin: 0;
+    background-color: rgb(218, 211, 211)  ; 
+ }
+
+header {
+    background-color: #365455 ;
+    padding: 3rem 2rem ;
+    color: white
+} 
+
+ header h1 {
+    font-size: 3rem ;
+    text-align:center ;
+ }
+
+.container {
+    width: 400px ;
+    margin:0 auto ;
+} 
+
+ section article {
+    transition:box-shadow 0.1s ease ;
+    background-color: white ;
+    margin: 1rem 0 ;
+    border-radius: 1rem ;
+    text-align:center ;
+    padding: 0.5rem 0 ;
+    cursor:pointer ;
+}
+
+section article:hover {
+    box-shadow: 0 0.1rem 0.4rem rgba(0, 0, 0,0.3) ;
+}
+ footer{
+    background-color:#365455 ;
+    padding: 3rem ;
+    color: #fff ;
+ }
+
+ footer section {
+    float: right ;
+ }
+
+ footer a {
+    color: #fff ;
+    width: 30px ;
+ }
+
+ footer a:hover {
+    color: rgb(6, 6, 7) ;
+ }

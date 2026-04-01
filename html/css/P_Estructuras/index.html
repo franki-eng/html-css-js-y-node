@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* aplica a todo el documento html */
+        :root {
+            background-color: aqua;
+        }
+        /* el primer hijo de cualquier elemento */
+        .container .element:first-child{
+            background-color: blue;
+        }
+        .yara p:first-child {
+            background-color: red;
+        }
+        /* el ultimo hijo de cualquier elemento */
+        .container .element:last-child {
+            background-color: black;
+            color: white;
+        }
+        .yara p:last-child {
+            background-color: black;
+            color: white;
+        }
+        /* seleccionar un elemento en especifico */
+        .yara p:nth-child(2){
+            background-color: blue;
+            color: skyblue;
+        }
+        .container .element:nth-child(2){   /* .element:nth-child(2)  es lo mismo */
+            background-color: brown;
+        }
+        /* elementos pares  */
+        .yara2 p:nth-child(2n){  /* pares  =2n */
+            background-color: rebeccapurple;
+        }
+        /* elementos impares */
+        .yara2 p:nth-child(2n-1){   /* impares =2n-1 */
+            background-color: blanchedalmond;
+            color: black;
+        }
+        /* todos los elementos
+        .yara2 p:nth-child(n){  todos los elementos =  .yara p { background-color: blue; }
+            background-color: blue;
+        } */
+        /* igual que :nth-child() pero comienza a contar desde el final */
+        .yara :nth-last-child(2){
+            background-color: brown;
+            color: white;
+        }
+        /* seleccionando un hijo dentro de otra clase (funciona para last como child normal) */
+        .parent :nth-child(2 of .special){
+            background-color: red;
+        }
+        /* solo selecciona a elementos de su mismo tipo  */
+            /* Selecciona "Element 1" */
+        .container1 div:first-of-type {
+        background: gold;
+        }
+        /* Selecciona "Element 3" */
+        .container1 p:first-of-type {
+        background: lime;
+        }
+        /* Selecciona los dos anteriores */
+        .container1 :first-of-type {
+        border: 2px solid black;
+        }
+        /* last-of-type es lo mismo que el anterior solo que va de abajo hacia arriba */
+        .container1 div:last-of-type{
+            background-color: black;
+            color: white;
+        }
+        /* hijo especifico de una misma clase */
+        /* Seleccionamos sólo el "Element 2", ya que no hay un segundo <p> */
+        .container1 :nth-of-type(2){
+            background: red;
+        }
+        /* hijo especifico de una misma clase pero comenzando desde abajo (last) */
+        .container1 :nth-last-of-type(2){
+            background-color: gold;
+            border: 2px solid black;
+        }
+        .container1 :nth-last-child(2 of .siu){
+            background-color: blue;
+            color: white;
+        }
+        /* Selecciona el hijo de un padre que sólo tiene un elemento hijo */
+        .contenedor :only-child{
+            color: white;
+            background-color: blue;
+        }
+        /* Selecciona los hijos de un padre que sólo tiene un elemento hijo de su mismo tipo */
+        /* En este caso, seleccionaría todos */
+        .contenedor1 :only-of-type {
+            padding: 4px;
+            background-color: yellow;
+        }
+        /* Permite seleccionar los elementos vacios (que no tengan nada adentro de ellas) */
+        .vacio div {
+            padding: 4px;
+            width: 100px;
+            height: 50px;
+            background-color: grey;
+            margin: 10px;
+        }
+        .vacio div:empty{
+            border: 3px solid black;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="elements">
+                <div class="element">Element 1</div>
+                <div class="element">Element</div>
+                <div class="element">Element 3</div>
+            </div>
+            <div class="elements">
+                <div class="element">Element 1</div>
+                <div class="element">Element</div>
+                <div class="element">Element 3</div>
+            </div>
+        </div>
+        <hr color="black"><hr color="black">
+        <div class="yara">
+            <p>yara 1</p>
+            <p>yara 2</p>
+            <p>yara 3</p>
+            <p>yara 4</p>
+            <p>yara 5</p>
+            <p>yara 6</p>
+        </div>
+        <hr color="black"><hr color="black">
+        <div class="yara2">
+            <p>yara 7</p>
+            <p>yara 8</p>
+            <p>yara 9</p>
+            <p>yara 10</p>
+            <p>yara 11</p>
+            <p>yara 12</p>
+        </div>
+        <div>
+            <div class="parent">
+                <div class="box">Yeah!</div>
+                <div class="box special">Yeah!</div>
+                <div class="box">Yeah!</div>
+                <div class="box special">Yeah!</div>
+                <div class="box">Yeah!</div>
+                <div class="box special">Yeah!</div>
+                <div class="box">Yeah!</div>
+              </div>
+        </div>
+        <br>
+        <div class="container1">
+            <div class="element1">Element 1</div>
+            <div class="element1">Element 2</div>
+            <p class="element1">Element 3</p>
+            <div class="element1 siu">Element 4</div>
+            <div class="element1 siu">Element 5</div><br>
+            <div class="element1">Element 6</div>
+        </div>
+        <hr color="black"><hr color="black"><hr color="black">
+        <div>
+            <div class="contenedor">
+                <strong>yara</strong>
+            </div>
+            <br>
+            <div class="contenedor1">
+                <strong>HI</strong>
+                <p>hijo parrafo</p>
+            </div>
+            <div class="contenedor1">
+                <strong>HI</strong>
+            </div>
+        </div>
+        <div class="vacio">
+            <div class="empty container"></div>
+            <div class="empty ghost container">
+                    <!-- este tiene espacios vacios(lo cual cuenta como relleno) -->
+            </div>
+            <div class="empty comment container"><!-- lala --></div>
+        </div>
+    </main>
+</body>
+</html>

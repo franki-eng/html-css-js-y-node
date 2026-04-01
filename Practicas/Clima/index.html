@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="clima_container">
+        <div class="titulo_container">
+            <h1 class="titulo">Busca el Clima</h1>
+        </div>
+        <div class="datos_container">
+            <p class="default">Agrega tu ciudad y pais, el resultado se mostrara aqui</p>
+        </div>
+        <div class="form_container">
+            <form class="formulario">
+                <select id="pais">
+                    <option  disabled selected value="" class="default">Seleccione</option>
+                    <option value="AR">Argentina</option>
+                    <option value="CO">Colombia</option>
+                    <option value="CR">Costa</option>
+                    <option value="ES">España</option>
+                    <option value="US">Estados Unidos</option>
+                    <option value="MX">Mexico</option>
+                    <option value="PE">Peru</option>
+                </select>
+                <input type="text" placeholder="ciudad" id="ciudad">
+                <button type="submit" id="buttonSubmit">Obtener Clima</button>
+            </form>
+        </div>
+        <div class="alertas"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

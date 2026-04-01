@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="title">
+        <h1>List Tasks Dynamic</h1>
+    </div>
+    <div id="sinHidden" class="">
+        <div>
+            <form id="task-form">
+                <h3>Selec Type Task</h3>
+                <select name="optionTask" id="optionTask">
+                    <option value="trabajo">Trabajo</option>
+                    <option value="personal">Personal</option>
+                    <option value="urgente">Urgente</option>
+                </select>
+                <input type="text" required placeholder="Task" name="newTask" id="inputTask">
+                <button type="submit" id="buttonSubmit">Añadir</button>
+            </form>
+        </div>
+        <div>
+            <ul id="list-tasks">
+                <div>
+                    <li class="lugar-listas">Lista de tareas</li>
+                </div>
+            </ul>
+        </div>
+    </div>
+    <div>
+        <div class="contains1 hidden">
+            <h3 class="tipeTaskTittle">Edit Task</h3>
+            <div class="contains2">
+                <form id="fomrNewElements">
+                    <div class="newOption">
+                        <label for="newOptionTask">Nuevo tipo de tarea</label>
+                        <select name="optionTask" id="newOptionTask">
+                            <option value="trabajo">Trabajo</option>
+                            <option value="personal">Personal</option>
+                            <option value="urgente">Urgente</option>
+                        </select>
+                    </div>
+                    <div class="newOption">
+                        <label for="newTask">Nueva tarea</label>
+                        <input type="text" id="newTask">
+                        <button type="submit" id="buttonEnviarNuevo">Enviar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

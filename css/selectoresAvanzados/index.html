@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+        }
+    /* selector por atributo */
+        /*  ^= comienza con
+        $= termina const */
+        img[src$="jpg"]{
+            width: 80vw;
+        }
+    /* selector hijo directo */
+        /* > = hijo directo osea solo hijo, nada de nieto bisnietos nada */
+        ul > strong{
+            color: skyblue;
+        }
+    /* selector de hermano abuacente */
+        h1 + p {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ingredientes</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni eum sapiente aliquid, veniam animi, dicta, in praesentium consequuntur maxime optio id minima ratione quae fuga omnis? Molestias, doloribus! Distinctio, quam!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum quia culpa provident commodi, nesciunt aperiam necessitatibus perspiciatis ullam ipsa exercitationem accusamus vero minus, ipsam incidunt. Libero ipsum quidem aspernatur optio!</p>
+    <ul>
+        <li class="ingrediente-faltante">harina</li>
+        <strong>limon</strong>
+        <li>Aceite</li>
+        <li>Sal</li>
+        <li>leche</li>
+        <li id="ingrediente-secreto">Levedaura</li>
+        <li><strong>Azucar</strong></li>
+    </ul>
+    <img src="1558050627589.jpg" alt="">
+</body>
+</html>

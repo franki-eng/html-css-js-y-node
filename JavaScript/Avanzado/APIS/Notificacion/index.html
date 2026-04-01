@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+            ;
+        }
+        body{
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+        .buttons_container{
+            width: 300px;
+            height: min-content;
+            display: grid;
+            grid-template-columns: repeat(2, 100px);
+            grid-template-rows: repeat(2, 50px);
+            gap: 50px;
+            justify-content: center;
+        }
+        p{
+            margin-block: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="buttons_container">
+        <button type="button" id="notificar">Notificarme</button>
+        <button type="button" id="verNotificacion">Ver notificacion</button>
+        <button type="button" id="abrirPantallaCompleta">Full Screen</button>
+        <button type="button" id="salirPantallaCompleta">Salir full Screen</button>
+        <button type="button" id="activarMicrofono">Activar Microfono</button>
+    </div>
+    <div id="salida" class="ocultar"></div>
+    <!-- <script src="app.js"></script> -->
+    <script src="app2.js"></script>
+    <script src="../Visibilite/app.js"></script>
+    <script src="../Speech/app.js"></script>
+</body>
+</html>

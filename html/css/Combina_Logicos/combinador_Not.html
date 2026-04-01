@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        hr {
+            background-color: black;
+            height: 5px;
+        }
+        /* el not significa que, todo lo que esta dentro del parentesis, no tomaran los valores
+        dados, y todo lo que este afuera de los parentesis si */
+        .principal :not(.main){
+            border: 2px solid black;
+            padding: 4px;
+            color: white;
+            background: indigo;
+        }
+        /* primero el not() afecta a todo y todos los que esten dentro del is(),
+        no seran afectados por los valores que se estan dando */
+        .principal1 :not(:is(.first1, .last1)) {
+            border: 2px solid black;
+            padding: 4px;
+            color: white;
+            background: indigo;
+        }
+        /* not encadenado */
+        #nose :not(.first2):not(.last2) {
+            border: 2px solid black;
+            padding: 4px;
+            color: white;
+            background: indigo;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div class="principal">
+            <p class="first">Hello, my first paragraph.</p>
+            <p class="main">Again, my main paragraph.</p>
+            <p class="last">Bye, my last paragraph.</p>
+        </div>
+        <hr>
+        <div class="principal1">
+            <p class="first1">Hello, my first paragraph.</p>
+            <p class="main1">Again, my main paragraph.</p>
+            <p class="last1">Bye, my last paragraph.</p>
+        </div>
+        <hr>
+        <div id="nose">
+            <p class="first2">Hello, my first paragraph.</p>
+            <p class="main2">Again, my main paragraph.</p>
+            <p class="last2">Bye, my last paragraph.</p>
+        </div>
+    </div>
+</body>
+</html>

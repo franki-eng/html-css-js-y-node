@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: sans-serif;
+        }
+        .container{
+            container-type: inline-size;
+            container-name: main;
+            font-size: 2rem;
+        }
+/*         los cambios que se pueden aplicar solo seran para los hijos, mas no para padres ni superiores o muhco menos a hermanos */
+        @container main (max-width:500px){
+            p{
+                color: #333;
+                font-size: 1.3rem;
+                transition: 1s;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta omnis iure recusandae eum ad, veniam iusto sit? Illo neque error eum quaerat inventore quis, omnis exercitationem, veritatis eligendi soluta velit.</p>
+    </div>
+</body>
+</html>

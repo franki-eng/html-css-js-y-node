@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* cuando el raton esta por encima */
+        /* :is(a, input){
+            margin-inline:5px;
+            margin-block:5px;
+        } */
+        a {
+            margin: 100px;
+        }
+        a:hover{
+            color: red;
+        }
+        /* cuando damos anticlick  */
+        a:active {
+            border: 2px solid #FF0000;
+            padding: 2px;
+        }
+        /* cuando tiene el foco */
+        #parrafo:focus {
+            border:2px double #444;
+            background-color: greenyellow;
+        }
+        /* es lo mismo que el :focus normal, pero este tambien afecta al label */
+        form :focus-within {
+            background: yellow;
+            color: black;
+            border:2px solid black;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+
+    </header>
+    <main>
+        <div>
+            <a href="https://www.youtube.com/watch?v=ywUGErzHGt8">Ir a YOUTUBE</a>
+        </div>
+        <div>
+            <a href="https://www.youtube.com/watch?v=ywUGErzHGt8">Ir a YOUTUBE 2</a>
+        </div>
+        <div>
+            <form action="">
+                <label for="parrafo">Name</label>
+                <input type="text" name="" id="parrafo">
+            </form>
+        </div>
+        <div>
+            <form>
+                <label>Name: <input type="text"></label>
+                <label>Email: <input type="text"></label>
+            </form>
+        </div>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select_Datalist</title>
+</head>
+<body>
+    <header>
+        <h2>Select y Datalist</h2>
+    </header>
+    <main>
+        <section>
+            <h3>Select Unico</h3>
+            <form action="">
+                <label for="vacio">seleccione su dragon</label>
+                <select name="dragones" id="dragon">
+                    <option disabled selected id="vacio">Eliga una opcion</option>
+                    <option value="fuego">D.fuego</option>
+                    <option value="agua">D.agua</option>
+                    <option value="hierva">D.hierva</option>
+                </select>
+                <br>
+                <input type="submit">
+                <button type="submit">enviar</button>
+                <input type="reset">
+            </form>
+        </section>
+        <hr> <hr>
+        <section>
+            <h3>Select multiple</h3>
+            <form action="">
+                <select name="dragon2" id="dragon2" multiple>
+                    <optgroup label="Elem. Oscuros">
+                        <option value="oscuro">oscuro</option>
+                        <option value="pirata">pirata</option>
+                    </optgroup>
+                    <optgroup label="Elem. Legendario">
+                        <option value="frankie">frankie</option>
+                        <option value="esejo">espejo</option>
+                    </optgroup>
+                </select>
+            </form>
+        </section>
+        <hr><hr>
+        <section>
+            <h3>Datalist</h3>
+            <form action="">
+                <input type="text" name="dragonario" id="dragonario" list="yara">
+                <datalist id="yara">
+                    <option value="Dragon suspiro"></option>
+                    <option value="dragon ventisncas"></option>
+                    <option value="dragon super nova"></option>
+                </datalist>
+                <input type="submit">
+            </form>
+        </section>
+        <hr><hr>
+        <section>
+            <h3>Datalist -range</h3>
+            <form action="">
+                <input type="range" name="rango" id="rango" list="estado" max="5" min="1">
+                <output></output>
+                <datalist id="estado">
+                    <option value="1">Muy satisfecho</option>
+                    <option value="2">Satisfecho</option>
+                    <option value="3">Indiferente</option>
+                    <option value="4">Decepcionado</option>
+                    <option value="5">Muys Decepcionado</option>
+                    <!-- para que salga el nombre de donde esta falta java script -->
+                </datalist>
+            </form>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>

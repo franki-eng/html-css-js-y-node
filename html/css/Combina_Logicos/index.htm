@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    /* forma mas larga */
+        /* esto no tiene nada que ver desde .titulo si va */
+        hr {
+            height: 5px;
+            background-color: black;
+        }
+        :root{
+            background-color: beige;
+        }
+        .page1 p{
+            margin:10px; 
+        }
+        /* desde aqui */
+        .page1 .titulo{
+            background-color: skyblue;
+            color: black;
+        }
+        .page1 .parrafo1{
+            background-color: skyblue;
+            color: black;
+        }
+        .page1 .menu{
+            background-color: skyblue;
+            color: black;
+        }
+        /* combinador logico is() */
+        :is(.page2 , .page1)h1{
+            margin:10px; 
+        }
+        .page2 h1:first-child{
+            color: black;
+            background-color: gray;
+        }
+        .page2 :is(.titulo1, .parrafo2, .menu2){
+            color: white;
+            background-color: blue;
+        }
+/* Usando Where() */
+        .page3 :where(.titulo3, .texto, .texto3){
+            background-color: aqua;
+            color: black;
+            margin: 16px;
+        }
+        .principal :first-child{
+            background-color: gray;
+            padding: 7px;
+            border: 5px black solid;
+        }
+        .principal h1:nth-of-type(2){
+            background-color: brown;
+            color: whitesmoke;
+            padding: 5px;
+        }
+        .principal :nth-last-child(2){
+            background-color: blueviolet;
+            color: white;
+            border: 3px black solid;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div class="page1">
+            <div class="titulo">
+                <h1>Pagina</h1>
+            </div>
+            <div class="parrafo1">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+            <div class="menu">
+                <div>Menu</div>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div>
+        <div class="page2">
+            <h1>Usando is()</h1>
+            <div class="titulo1">
+                <h1>Pagina</h1>
+            </div>
+            <div class="parrafo2">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+            <div class="menu2">
+                <div>Menu</div>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div>
+        <div class="page3">
+            <div class="principal">
+                <h1>Combinador Where()</h1>
+                <h2>Titulo</h2>
+                <h1>Pagina</h1>
+            </div>
+            <div class="titulo3">
+                <p>Es lo mismo que iS(), pero trabaja de otra manera con la
+                   especificadad, mientras que is(), suma la especifidad dentro de
+                   la funcion y lo que esta afuera, where(), solo toma lo que esta afuera
+                   lo que esta adentro, vale 0, no importar que este adentro
+                </p>
+            </div>
+            <div class="texto">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    Accusantium ratione ipsa deserunt repellendus neque adipisci 
+                    labore architecto necessitatibus
+                </p>
+            </div>
+            <div class="texto3">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    Accusantium ratione ipsa deserunt repellendus neque adipisci 
+                    labore architecto necessitatibus
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

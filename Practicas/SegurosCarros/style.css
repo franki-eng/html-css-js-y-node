@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+    background-image: url("pixelcut-export_\(1\)--U4EItJOH-transformed.jpeg");
+    background-size: cover;
+    color: #101632dd;
+}
+div, ul, nav, header, footer, a, li, label, body,h1, h2{
+    margin: 0;
+    padding: 0;
+}
+.all_container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.tittle{
+    text-align: center;
+}
+.cotizador_container{
+    display: flex;
+    flex-direction: column;
+    width: clamp(400px, 700px, 800px);
+    background-color: #fff8;
+    border-radius: 25px;
+    margin: 50px;
+}
+.formulario_container{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+}
+.button_container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.buttons{
+    margin-inline: 20px;
+}
+.button{
+    margin-right: 10px;
+}
+h2{
+    text-align: center;
+}
+.buttonSubmit-container{
+    margin-block: 20px;
+    display: flex;
+    justify-content: center;
+}
+h1{
+    margin-block: 20px;
+}
+.inputs-container{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.inputs{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.selects{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.input-container{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    justify-content: space-around;
+}

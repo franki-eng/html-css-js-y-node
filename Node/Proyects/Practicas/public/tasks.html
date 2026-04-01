@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard - Task Manager</title>
+  <link rel="stylesheet" href="stylesTasks.css">
+</head>
+<body>
+  <div class="dashboard">
+    <header>
+      <h1>Mis Tareas</h1>
+      <button id="logout-btn">Cerrar Sesión</button>
+    </header>
+
+    <section class="new-task">
+      <h2>Agregar Tarea</h2>
+      <form id="task-form">
+        <input type="text" id="task-title" name="title" placeholder="Título de la tarea" required>
+        <button type="submit">Agregar</button>
+      </form>
+    </section>
+
+    <section class="task-list">
+      <h2>Lista de Tareas</h2>
+      <ul id="tasks">
+        <!-- Aquí se agregarán las tareas -->
+      </ul>
+    </section>
+  </div>
+  <div id="edit-modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Editar Tarea</h2>
+        <form id="edit-form">
+            <input type="hidden" id="edit-task-id">
+            <label for="edit-title">Título</label>
+            <input type="text" id="edit-title" required>
+            <button type="submit">Guardar</button>
+        </form>
+    </div>
+</div>
+
+  <script src="tasks.js"></script>
+</body>
+</html>

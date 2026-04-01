@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .yara{
+            position: absolute;
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            position: absolute;
+        }
+        .box--blue{
+            background-color: blue;
+            left: 500px;
+/*             top: 40px;
+            right: 50px;
+            bottom: 50px; */
+            /* podemos darle todos estas propiedades, siempre y cuando tenga un position, si pones top y left, ya no podemos poder rigth ni bottom. Ademas podemos usar el z-index: 10; este dividi los elementos en capas, cuando mas alto sea el numero, este elemento apracera encima, todo depende del valor del z-index:  */
+        }
+        .box--red{
+            background-color: red;
+        }
+        .box--green{
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <div class="yara">
+        <div class="box box--blue"></div>
+    </div>
+</body>
+</html>

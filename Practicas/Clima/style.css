@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(#5770ff, #31b985);
+    background-repeat: no-repeat;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    color: #f3f3f3;
+}
+.clima_container{
+    width: 40%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.titulo{
+    letter-spacing: 3px;
+    margin-bottom: 50px;
+}
+.titulo_clima{
+    font-size: 1.2rem;
+    margin-bottom: 6px;
+}
+.clima_central{
+    font-size: 2.8rem;
+    margin-bottom: 4px;
+}
+.max_clima, .min_clima{
+    font-size: .9rem;
+    margin-block: 4px;
+}
+.min_clima{
+    margin-bottom: 20px;
+}
+.formulario{
+    width: 100%;
+    padding: 0 10px;
+}
+input, select{
+    width: 100%;
+    margin-block: 7px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+}
+.alertas{
+    width: 100%;
+}
+.error{
+    margin: auto;
+    background-color: #f82929;
+    margin-top: 20px;
+    padding: 8px;
+    border-radius: 8px;
+    width: 90%;
+}
+.exito{
+    margin: auto;
+    background-color: #03ac1f;
+    margin-top: 20px;
+    padding: 8px;
+    border-radius: 8px;
+    width: 90%;
+}
+button{
+    margin-top: 15px;
+    width: 100px;
+    height: 30px;
+    color: #000;
+    background-color: #f3f3f3;
+    transition: background-color .6s, color .6s, outline .6s;
+    border-radius: 5px;
+    border: none;
+}
+button:hover{
+    background-color: #000;
+    color: #fff;
+}
+p{
+    font-size: .8rem;
+    margin-bottom: 40px;
+}

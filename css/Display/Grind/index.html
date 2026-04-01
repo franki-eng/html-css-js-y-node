@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: sans-serif;
+        }
+        .grid{
+            display: grid;
+            height: 100vh;
+            /* aca nos estamos refieriendo al tamaño de cada columna, osea cada valor que vemos, es una columna, en mi caso coloque 4 columnas
+            Dentro de eso valores, podemos usar la propiedad de repeat(), ademas podemos usar minmax(), primero va el minimo y luego el maximo */
+            grid-template-columns: repeat(2,minmax(200px, 300px)) 1fr;
+            /* podemos hacer lo mismo con las filas, aca yo solo tengo 2 filas */
+            grid-template-rows: repeat(2, 1fr);
+        }
+        .grid-item{
+            background-color: #48e;
+            margin: 10px;
+            padding: 10px;
+            font-size: 30px;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <div class="grid-item">1</div>
+        <div class="grid-item">2</div>
+        <div class="grid-item">3</div>
+        <div class="grid-item">4</div>
+        <div class="grid-item">5</div>
+        <div class="grid-item">6</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: sans-serif;
+        }
+        .flexbox{
+            display: flex;
+            flex-direction: row;
+            /* podemos usar el flex-flow: el cual este resume el flex-wrap y flex-direction */
+            /* podemos centar elementos, usando align-items cuando es solo un elemento y align-content para varios, tambien usamos justify-content */
+            align-items: center; /* este es en el eje main */
+            justify-content: start; /* este es para alinear en el eje croos asixc */
+            flex-wrap: wrap;
+            border: 2px solid #000;
+            gap: 10px; /* este es la separacion que hay entre cada elemento */
+        }
+        /* ahora vamos a aplicar propiedades a los hijos dentro del flex */
+        .flex-item{
+            
+            background-color: red;
+            color: white;
+            text-align: center;
+            font-size: 40px;
+            
+        /*    flex-grow: 1; este, busca todo el espacio disponible dentro de la caja y lo reparte entre todos los elementos, en mi caso son 3, asi que cada uno tendra el mismo espacio */
+            flex-shrink: 1;/*  aca hace lo mismo, pero hace que se encojan, conforme mas pongamos mas se encojen */
+            flex-basis: 150px; /* este establece un tamaño minimo de hasta cuando se va a enconjer y cuando llegue al limite este se ira para abajo gracias al flex-wrap: wrap; */
+            flex-grow: 1;
+            /* podemos abreviar estas 3 propiedades usadl simplemente flex: flex-grow   flex-shrink   flex-basis;  este acepta estos 3 valores y en ese orden */
+            flex: 1 1 200px;
+        }
+        .flex-item:first-child{
+            background-color: #d35;
+            /* flex-grow: 2;    como anteriormente le di a todos el espacio igual, aca estoy dando el doble de lo que tiene todos a el primer hijo, entonces ahora todo se divira en 4 y el primero tendra 2 y los demas 1 */
+            
+        }
+        .flex-item:nth-child(2n){
+            background-color: blue;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="flexbox">
+        <div class="flex-item">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+        <div class="flex-item">4</div>
+        <div class="flex-item">5</div>
+        <div class="flex-item">6</div>
+        <div class="flex-item">7</div>
+        <div class="flex-item">8</div>
+        <div class="flex-item">9</div>
+        <div class="flex-item">10</div>
+        <div class="flex-item">11</div>
+        <div class="flex-item">12</div>
+    </div>
+</body>
+</html>

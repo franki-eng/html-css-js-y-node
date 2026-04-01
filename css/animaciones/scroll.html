@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: sans-serif;
+            margin: 0;
+            box-sizing: border-box;
+            background-color: #ddd;
+            height: 200vh;
+        }
+        *{
+            box-sizing: border-box;
+        }
+        div{
+            box-sizing: border-box;
+        }
+        .crecedor{
+            height: 200vh;
+        }
+        .container{
+            /* el primer termino es el nombre del scroll, el segundo es en que se va a basar para realizar la animacion, en este caso al scroll en el eje y, inline seria en el eje x */
+            scroll-timeline: --mierda block ;
+            overflow-y: scroll;
+            height: 50vh;
+        }
+        .box{
+            background-color: #fff;
+            border: 4px solid #48e;
+            padding: 6px;
+            border-radius: 30px;
+            position: fixed;
+            width: 100%;
+        }
+        .barra{
+            width: 10%;
+            background-color: #48e;
+            padding: 20px;
+            border-radius: 30px;
+            /* se coloca el nombre de la animacion, para poder llamarla, es como una funcion */
+            animation-name: llenar-barra;
+            /* esto es la duracion de lña animacion */
+            animation-fill-mode: both;
+            /* esto esta para el tipo de ruva de animacion */
+            animation-timing-function: linear;
+            animation-timeline: --mierda;
+        }
+        .barra:active{
+            animation-play-state: paused;
+        }
+
+        /* estos son trasiciones */
+        /* .barra:active{
+            width: 100%;
+            transition-duration: 3s;
+            background-color: #0f0;
+        }
+        .box:has(.barra:active){
+            border: 4px solid #0f0;
+            transition-duration: 3s;
+        } */
+
+        /* ANIMACIONES */
+
+        @keyframes llenar-barra {
+            from{
+                width: 0%;
+            }
+            to{
+                width: 100%;
+                background-color: #0f0;
+            }
+        } 
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="crecedor">
+            <div class="box">
+                <div class="barra"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

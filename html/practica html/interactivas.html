@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactivas</title>
+</head>
+<body>
+    <header>
+        <h2>Interactivas</h2>
+    </header>
+    <main>
+        <div>
+            <h3>Etiqueta Detalist</h3>
+            <details> <!-- siempre el summary debe de ir dentro de un detalist -->
+                <summary>
+                    ¿Que dia es hoy?
+                </summary>
+                <p>
+                    hoy es viernes y toca fuchibol
+                    jajaja, espero que me vaya muy bien en 
+                    la universidad
+                </p>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROoINw72D6X23-y0PKQqeJJtJVQ0IqDTnorhdt6yzuUA&s" 
+                alt="imagen de la champions">
+            </details>
+            <details>
+                <summary>Hoy es viernes</summary>
+                <p>
+                    toca jugar en la tarde y en la noche
+                    con el equipo de ñawi
+                </p>
+            </details>
+        </div>
+        <div>
+            <!-- todo el funcionamiento es con JavaScript -->
+            <h3>Modal</h3>
+            <dialog>
+                <p>
+                    este es un dialogo de prueba
+                </p>
+                <button onclick="cerrar()">Cerrar</button>
+            </dialog>
+            <button id="btnModal" onclick="openModal">Abrir modal</button>
+        </div>
+        <div>
+            <h3>Contenido editable</h3>
+            <p contenteditable="true">
+                este es un parrafo editable
+            </p>
+        </div>
+        <div>
+            <h3>Contenido oculto</h3>
+            <p hidden id="pass">
+                esta es la clave secreta "yara123"
+            </p> <!-- esta funcion funciona con JavaScript -->
+            <button id="pass">Mostar/Ocultar</button>
+        </div>
+        <div>
+            <details>
+                <summary>URGENTE</summary>
+                <p>nombre del sugeto</p>
+                <img src="https://i.pinimg.com/originals/35/2f/b4/352fb40fdb77032d9fe485585d06dbc8.jpg" 
+                height="500px" width=300px alt="foto del sujeto">
+            </details>
+        </div>
+        <div>
+            <dialog open="true">
+                <p>yara</p>
+            </dialog>
+        </div>
+    </main>
+    <footer>
+
+    </footer>
+    <script>
+        function openModal(){
+            let modal =document.querySelector
+            ('dialog');
+            modal.showModal();
+        }
+        function cerrar(){
+            let modal =document.querySelector
+            ('dialog');
+            modal.close();
+        }
+    </script>
+</body>
+</html>

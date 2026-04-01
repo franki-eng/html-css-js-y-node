@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container_cripto">
+        <div class="imagen_container">
+            <img src="cripto.webp" alt="criptomonedas">
+        </div>
+        <div class="formulario_container">
+            <form class="formulario">
+                <label for="moneda">Elige tu moneda</label>
+                <select name="moneda" id="moneda">
+                    <option value="" selected disabled>Elige tu moneda</option>
+                    <option value="USD">Dolar Estaunidense</option>
+                    <option value="MXN">Peso mexicano</option>
+                    <option value="GBP">Libras</option>
+                    <option value="PEN">Soles</option>
+                    <option value="EUR">Euros</option>
+                </select>
+                <label for="criptomoneda">Elige tu Criptomoneda</label>
+                <select name="criptomoneda" id="criptomoneda">
+                    <option value="" selected disabled>Elige tu Criptomoneda</option>
+                </select>
+                <button type="submit" class="buttonSubmit">Consultar</button>
+            </form>
+            <div class="alerta"></div>
+            <div class="resultados"></div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

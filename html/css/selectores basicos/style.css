@@ -1,0 +1,47 @@
+/* selector de tipo
+p { 
+    color: chocolate;
+} */
+
+
+/* selector de clase
+.parrafo1 {
+    color: aqua;
+}
+.parrafo3 {
+    color: blue;
+}
+ */
+
+
+/* selector de id 
+#parrafo2 {
+    color: brown;
+}
+#parrafo4 {
+    color: blueviolet;
+}
+
+
+selector de atributo 
+el *="style"  significa que, en nuestro enlace si o si
+debe de tener la palabra style, no importa en el orden
+donde este, si no esta, no se aplicara los valores
+
+a[href*="style"]{
+    color: red;
+} 
+
+/* selector universal  */
+*{
+    color: blue;
+    text-align: center;
+    font-size: 15px;
+}
+
+a[href*="style"]{
+    color: red;
+}
+a:hover{
+    color: indigo;
+}

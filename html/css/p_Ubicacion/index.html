@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* a cualquier link */
+        :any-link {
+            color: red;
+            padding: 5px;
+        }
+        /* a link no visitados */
+        a:link {
+            color: green;
+            font-weight: bold;
+        }
+        /* link que ya fueron visitados */
+        a:visited {
+            color: blue;
+        }
+        /* target, es como visitar enlaces que estan dentro de nuestro html, no visitamos otras
+        paginas sino dentro de html */
+        :target{
+            background-color: rgb(231, 231, 65);
+            transition: 3s;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div>
+            <div>
+                <a href="#seccion1">Ir a la seccion 1</a>
+            </div>
+            <div>
+                <a href="#seccion2">Ir a la seccion 2</a>
+                <div id="volver"></div>
+            </div>
+        </div>
+        <div>
+            <a href="https://www.youtube.com/results?search_query=combinadores+logicos+CSS" target="_blank">Facebook</a>
+        </div>
+        <div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing 
+                elit. Maiores nostrum eos, ut voluptate cumque quia! 
+                Aliquam neque dolorem sunt fugiat ab maiores voluptas 
+                laborum ipsa optio aperiam, sit cupiditate nemo.
+            </p>
+            <br><br><br>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing 
+                elit. Maiores nostrum eos, ut voluptate cumque quia! 
+                Aliquam neque dolorem sunt fugiat ab maiores voluptas 
+                laborum ipsa optio aperiam, sit cupiditate nemo.
+            </p>
+            <br><br><br>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing 
+                elit. Maiores nostrum eos, ut voluptate cumque quia! 
+                Aliquam neque dolorem sunt fugiat ab maiores voluptas 
+                laborum ipsa optio aperiam, sit cupiditate nemo.
+            </p>
+            <br><br><br>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing 
+                elit. Maiores nostrum eos, ut voluptate cumque quia! 
+                Aliquam neque dolorem sunt fugiat ab maiores voluptas 
+                laborum ipsa optio aperiam, sit cupiditate nemo.
+            </p>
+        </div>
+        <br>
+        <div>
+            <a href="">Yara</a>
+        </div>
+        <div>
+            <a href="">instragram</a>
+        </div>
+        <div>
+            <div id="seccion1">
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing 
+                    elit. Maiores nostrum eos, ut voluptate cumque quia! 
+                    Aliquam neque dolorem sunt fugiat ab maiores voluptas 
+                    laborum ipsa optio aperiam, sit cupiditate nemo. 
+                </p>
+            </div>
+        </div>
+        <div>
+            <div id="seccion2">
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing 
+                elit. Maiores nostrum eos, ut voluptate cumque quia! 
+                Aliquam neque dolorem sunt fugiat ab maiores voluptas 
+                laborum ipsa optio aperiam, sit cupiditate nemo.
+                </p>
+            </div>
+        </div>
+        <div>
+            <a href="#volver">Volver</a>
+        </div>
+    </main>
+</body>
+</html>

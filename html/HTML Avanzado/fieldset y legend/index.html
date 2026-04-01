@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #0c0b0bee;
+            margin: 0px;
+            font-family: sans-serif;
+        }
+        form{
+            background-color: #0004;
+            max-width: 500px;
+            margin: auto;
+            color: #fffe;
+            margin-top: 30px;
+            padding: 8px 20px ;
+            border-radius: 5px;
+            border: 4px solid none;
+            box-shadow: 0 0 40px #fff2;
+        }
+        input{
+            width: 100%;
+            box-sizing: border-box;
+            padding: 6px 12px;
+            margin: 9px 0;
+            border-radius: 5px;
+            border: 0.5px solid #8f8d8ddd;
+            background-color: transparent;
+            color: #bebbbb;
+            font-family: sans-serif;
+            font-family: sans-serif;
+        }
+        input::placeholder{
+            font-family: sans-serif;
+            letter-spacing: 0.8px;
+            background-color: transparent;
+        }
+        input:hover{
+            box-shadow: 0 0 15px #fff2;
+            
+        }
+        input:focus{
+            box-shadow: 0 0 15px #d4d3d35e;
+            background-color: transparent;
+        }
+        fieldset{
+            margin: 12px 0 20px 0;
+            border-radius: 5px;
+            border: 1px solid #4e4e4d;
+        }
+        legend{
+            color: #aaa;
+            letter-spacing: 1px;
+            font-family: sans-serif;
+            padding: 2px 4px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <form>
+           <fieldset>
+                <legend>Informacion Basica</legend>
+                <input type="text" placeholder="Nombre">
+                <input type="text" placeholder="Apellido">
+                <input type="number" placeholder="Edad">
+           </fieldset>
+           <fieldset>
+                <legend>Informacion de Contacto</legend>
+                <input type="email" placeholder="Email">
+                <input type="tel" placeholder="Telefono">
+           </fieldset>
+        </form>    
+    </div>
+</body>
+</html>

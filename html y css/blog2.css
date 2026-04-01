@@ -1,0 +1,110 @@
+#titulo {
+    color:tomato ;
+}
+
+.titulo{
+    color:rgb(0, 26, 255) ; text-align: center;
+    font-family:"Bebas Neue"
+}
+
+article p {
+    color:blueviolet ;
+}
+
+.texto {
+    color:purple ; text-align:center ;
+}
+
+.parrafo {
+    color:rgb(25, 13, 130) ; text-align:center ;
+}
+
+.parrafo2 {
+    color:firebrick ; text-align:center ;
+}
+
+/* usando el modo sexagesimal 
+.titulo2 {
+    color: #fa0   
+    color: #ff0000
+    color: rgb(25, 250, 36)
+
+}
+*/
+
+.titulo {
+    color: rgb(10, 80, 199) 
+}
+
+/* #titulo { 
+    border:3px  black  solid ; */
+    /*
+    tipos de bordes
+     dotted
+     dashed
+     solid
+     double
+     groove
+     ridge
+     inset
+     outset
+     none
+     hiden
+    */ 
+
+.titulo2 {
+    border-style: solid ;
+    border-color: rgb(70, 80, 199);
+    border-radius: 5px ;
+    border-width: 4pt ;
+    border-width: auto; 
+}
+
+ header {
+    text-align: center ;
+    text-shadow: 5px 3px 4px rgb(15, 50, 246) ;
+    font-family: "Bebas Neue" 
+ }
+
+a:link {
+    color:orange;
+}
+
+a:visited {
+    color:red;
+}
+a:hover {
+    color:blue ;
+}
+
+a:active {
+    color:gray ;
+}
+
+ th, td {
+    border:solid 2px rgb(225, 238, 170) ;
+    padding: 5px ;
+    text-align:center;
+    background-color:aqua;
+ }
+
+ table {
+    border-collapse:collapse ;
+    text-align:center ; 
+ }
+
+ th {
+    background-color: blue;
+    color:white;
+    text-align:right  ;
+ }
+ 
+ tr :hover{
+    background-color: red ;
+    cursor:pointer ;
+ }
+
+ tr:nth-child(even) {
+    background-color: green  ;
+ }
+

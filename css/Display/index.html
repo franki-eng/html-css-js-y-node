@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       body{
+        background-color: beige;
+            margin: 0;
+        }
+        .nav{
+            background-color: #b38f5a;
+        }
+        .nav__list{
+            margin: 0;
+            text-align: center;
+        }
+        .nav__items{
+            display: inline-block;
+            font-family: sans-serif;
+            background-color: #b38f5a;
+        }
+        .nav__items:hover{
+            transition: 0.6s;
+            background-color: #e0b461;
+        }
+        .nav__link{
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+        }
+        .link--button{
+            text-decoration: none;
+            padding: 4px 18px;
+            color: #b38f5a;
+            background-color: #fff;
+            border-radius: 2px ;
+            border: 1px solid transparent;
+            margin-left: 60px;
+        }
+        .link--button:hover{
+            transition: 0.6s;
+            background-color: #b38f5a;
+            border: 1px solid #fff;
+            color: #fff;
+        }
+        .nav__items:has(>a.link--button){
+            background-color: transparent;
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <ul class="nav__list">
+            <li class="nav__items">
+                <a href="" class="nav__link">Link 1</a>
+            </li>
+            <li class="nav__items">
+                <a href="" class="nav__link">Link 2</a>
+            </li>
+            <li class="nav__items">
+                <a href="" class="nav__link">Link 3</a>
+            </li>
+            <li class="nav__items">
+                <a href="" class="nav__link">Link 4</a>
+            </li>
+            <li class="nav__items">
+                <a href="" class="nav__link">Link 5</a>
+            </li>
+            <li class="nav__items">
+                <a href="" class="nav__link link--button">Login</a>
+            </li>
+        </ul>
+    </nav>
+</body>
+</html>

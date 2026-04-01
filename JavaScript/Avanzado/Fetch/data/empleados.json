@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "nombre":"Felipe",
+        "empresa":"Ñawi.Sac",
+        "trabajo":"Desarrollador web"
+    },
+    {
+        "id": 2,
+        "nombre":"Juan",
+        "empresa":"Ñawi.Sac",
+        "trabajo":"Desarrollador web"
+    },
+    {
+        "id": 3,
+        "nombre":"Frank",
+        "empresa":"Ñawi.Sac",
+        "trabajo": "Backend"
+    }
+]

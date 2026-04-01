@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de input</title>
+</head>
+<body>
+    <header>
+
+    </header>
+    <main>
+        <div>
+            <form action="">
+                <!-- texto corto -->
+                <fieldset>
+                    <legend>ALFA NUMERICOS</legend>
+                    <label for="input_texto_corto">Nombre</label>
+                    <input type="text" id="input_texto_corto" placeholder="Digite su nombre" required
+                    name="texto_corto">
+                    <br>
+                    <br>
+                    <!-- texto para busqueda -->
+                    <label for="input_busqueda">Buscar</label>
+                    <input type="search" id="input_busqueda" placeholder="Ingrese su busqueda">
+                    <br>
+                    <br>
+                    <!-- texto para telefono -->
+                    <label for="input_telefono">Telefono</label>
+                    <input type="tel" id="input_telefono" placeholder="Ingrese su telefono">
+                    <br>
+                    <br>
+                    <!-- texto para URLS -->
+                    <label for="url">Url</label>
+                    <input type="url" id="url" placeholder="Ingrese el Url">
+                    <br>
+                    <br>
+                    <!-- texto para contraseña -->
+                    <label for="input_contraseña">Contraseña</label>
+                    <input type="password" id="input_contraseña" placeholder="digite su contraseña">
+                    <br>
+                    <br>
+                    <!-- texto para campo oculto -->
+                    <label for="input_oculto">Texto oculto</label>
+                    <input type="hidden" id="input_oculto" placeholder="escribe tu texto oculto">
+                    <br>
+                    <br>
+                    <!-- texto largo -->
+                    <label for="texto_largo">Texto largo</label>
+                    <br>
+                    <textarea name="texto largo" id="texto_largo" placeholder="Escriba" cols="30" rows="10"></textarea>
+                    <br>
+                </fieldset>
+            </form>
+            <br>
+            <form action="">
+                <!-- spellcheck funciona para los 3 -->
+                <label for="texto1">Texto 1</label>
+                <input type="text"id=texto1 spellcheck="true">
+                <br>
+                <label for="">texto largo</label>
+                <br>
+                <textarea name="yara"id="" cols="30" rows="10" spellcheck="true"></textarea>
+            </form>
+        </div>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>

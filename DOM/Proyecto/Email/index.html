@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="spinner.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="all_formulario">
+        <h1>Enviar Email</h1>
+        <div class="formulario_container">
+            <form class="formulario">
+                <div class="input-container">
+                    <label for="email">Email:</label>
+                    <input type="text" id="email" class="form-input" name="email">
+                </div>
+               <div class="input-container">
+                     <label for="asunto">Asunto:</label>
+                    <input type="text" id="asunto" class="form-input" name="asunto">
+                </div>
+                <div class="input-container">
+                    <label for="message">Mensaje:</label>
+                    <textarea name="message" id="message"></textarea>
+                </div>
+                <div class="button-containers">
+                    <button class="send" disabled type="submit">
+                        <div class="material-symbols-outlined">Send</div>
+                        Enviar
+                    </button>
+                    <button type="reset">
+                        <div class="material-symbols-outlined">Delete</div>
+                        Reset
+                    </button>
+                </div>
+            </form>
+            <div class="spinner-container">
+                <div class="sk-chase">
+                    <div class="sk-chase-dot"></div>
+                    <div class="sk-chase-dot"></div>
+                    <div class="sk-chase-dot"></div>
+                    <div class="sk-chase-dot"></div>
+                    <div class="sk-chase-dot"></div>
+                    <div class="sk-chase-dot"></div>
+                  </div>
+            </div>
+            <div class="alerta">
+                Mensaje enviado correctamente
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

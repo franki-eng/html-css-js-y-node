@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #0c0b0bee;
+            margin: 0px;
+            font-family: sans-serif;
+        }
+        .formulario{
+            background-color: #0004;
+            max-width: 500px;
+            margin: auto;
+            color: #fffe;
+            margin-top: 30px;
+            padding: 10px 0 20px 0;
+            border-radius: 5px;
+            border: 4px solid none;
+            box-shadow: 0 0 40px #fff2;
+        }
+        .form_input{
+            padding: 6px 20px;
+        }
+        h2{
+            text-align: center;
+            margin: 10px 0 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            
+            
+        }
+        input, textarea{
+            width: 100%;
+            box-sizing: border-box;
+            padding: 6px 12px;
+            margin: 15px 0 5px;
+            border-radius: 5px;
+            border: 0.5px solid #8f8d8ddd;
+            background-color: #0c0b0bdd;
+            color: #bebbbb;
+            font-family: sans-serif;
+        }
+        textarea{
+            font-family: sans-serif;
+            min-width: 100%;
+            min-height: 100px;
+            /* max-height: 200px;  poner el maximo estaria limitando al usuario, por ello no es recomendable ponerlo */
+            resize: none; /*esta sirve para poner si se puede mover el textArea, si esta en none, se desactiva y no se mueve*/
+        }
+        :is(input, textarea, .checkbox):hover{
+            box-shadow: 0 0 15px #fff2;
+            
+        }
+        :is(input, textarea, .checkbox):focus{
+            box-shadow: 0 0 15px #d4d3d35e;
+        }
+        label{
+            font-size: 15px;
+        }
+        .checkbox{
+            width: auto;
+            height: 10px;
+            margin-inline-start: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div> 
+        <form class="formulario">
+            <h2>formulario de contacto</h2>
+            <div class="form_input">
+                <label for="inputName">Nombre Completo</label>
+                <input type="text" placeholder="Ñawi Llantero" id="inputName">
+            </div>
+            <div class="form_input">
+                <label for="inputEmail">Email</label>
+                <input type="text" placeholder="ejemplo@" id="inputEmail">
+            </div>
+            <div class="form_input">
+                <label for="textMensaje">Mensaje</label>
+                <textarea placeholder="Deja tu mensaje" id="textMensaje"></textarea>
+            </div>
+            <div class="form_input">
+                <label for="checkBoxTerminos">Acepto Terminos y Condiciones</label>
+                <input type="checkbox" id="checkBoxTerminos" class="checkbox">
+            </div>
+        </form>
+    </div>
+</body>
+</html>

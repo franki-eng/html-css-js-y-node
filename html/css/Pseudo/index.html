@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .links {
+            margin-block: 10px;
+        }
+        .links a{
+            margin-block:10px;
+            margin-inline:10px;
+            padding: 5px;
+        }
+        .links a:link{
+            color:black;
+            background-color: rgb(161, 141, 141);
+        }
+        .links a:visited{
+            color:violet;
+        }
+        .caja1{
+            background-color: pink;
+            width:100px;
+            height:100px;
+        }
+        /* cuando el raton esta por encima */
+        :is(.links a, .caja1):hover{
+            background-color: skyblue;
+            padding: 5px;
+            border-radius: 5px;
+            color: blue;
+            font-size: 18px;
+        }
+        /* cuando esta activo */
+        .caja1:active{
+            background-color: green;
+        }
+        .cajota:has(#afir:checked) .caja1{
+            background-color: yellow;
+        }
+        /* cuando el elemento tiene el foco */
+        .name{
+            background-color: skyblue;
+            margin: 0px;
+            padding: 0px;
+            border: 2px solid black;
+        }
+        .name:focus::placeholder {
+            color: black;
+            border: 0px;
+        }
+        /* cuando el elemento esta en checked */
+        .nose:has(.saiyajin:checked) label{
+            padding: 5px;
+            background-color: blue;
+        }
+        .nose:has(.saiyajin:checked) input{
+            width: 50px;
+            height: 50px;
+        }
+        /* cuando el elemento es solo lectura */
+        .lectura:read-only {
+            background-color: aqua;
+        }
+        /* cuando el elemnto esta enabled */
+        .lectura:enabled{
+            background-color: green ;
+        }
+        /* con has() */
+        /* .yara:has(input:focus)::placeholder{
+            color: black;
+        } */
+        /* sin has() */
+        .yara .lectura:focus::placeholder{
+            color:black;
+        }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <header>
+
+    </header>
+    <main>
+        <div class="links">
+            <a href="https://www.google.com.pe/?hl=es" target="_blank">Ir a google</a>
+            <a href="https://www.youtube.com/" target="_blank">Ir a youtube</a>
+            <a href="https://www.facebook.com/" target="_blank">Ir a facebook</a>
+        </div>
+        <div>
+            <div class="cajota">
+                <form action="">
+                    <label for="afir">Marque esta opcion</label>
+                    <input type="checkbox" id="afir">
+                </form>
+                <div class="caja1">
+                    <p>CSS es lo mejor</p>
+                </div>
+            </div>
+            <br>
+            <div>
+                <input type="text" placeholder="Ingrese su nombre" class="name">
+            </div>
+            <div class="nose">
+                <label for="estado">Saiyajin</label>
+                <input type="checkbox"class="saiyajin" id="estado" value="Saiyajin">
+            </div>
+            <div>
+                <input class="lectura" placeholder="esto es solo lectura" disabled>
+            </div>
+            <div class="yara">
+                <input type="text" class="lectura" 
+                placeholder="escriba">
+            </div>
+        </div>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>

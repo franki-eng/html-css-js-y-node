@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+                body{
+            font-family: sans-serif;
+            margin: 0;
+            box-sizing: border-box;
+            background-color: #ddd;
+            height: 200vh;
+        }
+        *{
+            box-sizing: border-box;
+        }
+        div{
+            box-sizing: border-box;
+        }
+        .crecedor{
+            height: 100vh;
+        }
+        .box{
+            /* esta animacion es en base al view, o mejor dicho a la vista del elemento en cuestion, osea que cuando el elemento se ve en la pantalla va a empezar la animacion y cuando elemento yua no se vea va a terminar la animacion */
+            height: 100px;
+            view-timeline: --cajita;
+            background-color: #48e;
+            padding: 20px;
+            animation: llenar-barra both;
+            animation-timeline: --cajita;
+            animation-timing-function: linear;
+            /* estos son los rango de cuando quieres que empieze la  animacion, hay valrios valores, pero los mas usado son cover y contain ya que cover, nos dice que no bien se vea una pequeña parte o si ya esta en el viewport, ya comienza la animacion, pasara lo mismo con el final, contain, hace que hasta que el 100% de la altura de la caja, se vea, no va a empezar la animacion */
+            animation-range-start: contain 10%;
+            animation-range-end: cover 80%;
+        }
+        @keyframes llenar-barra {
+            from{
+                opacity: 0;
+            }
+            to{
+                opacity: 1;
+            }
+        } 
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="crecedor"></div>
+        <div class="box"></div>
+        <div class="crecedor"></div>
+    </div>
+</body>
+</html>
